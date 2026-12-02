@@ -1,0 +1,59 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    # Horário do GitHub é UTC. Brasília/Tocantins = UTC-3.
+    - cron: "0 12 * * *"   # 09:00
+    - cron: "0 22 * * *"   # 19:00
+    - cron: "0 6 * * 1"    # segunda 03:00 -> renova o token
+  workflow_dispatch:        # botão "Run workflow" para publicar na hora
+    inputs:
+      teste:
+        description: "Só testar (não publica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write           # para salvar o publicados.json
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule != '0 6 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publicar próximo post
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node publicar.js ${{ inputs.teste && '--teste' || '' }}
+      - name: Salvar histórico
+        run: |
+          git config user.name "robo-instagram"
+          git config user.email "robo-instagram@users.noreply.github.com"
+          git add publicados.json || true
+          git diff --cached --quiet || (git commit -m "Instagram: post publicado" && git push)
+
+  renovar-token:
+    if: github.event.schedule == '0 6 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Renovar token e gravar no Secret
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "Secret GH_PAT não configurado: renove o token manualmente a cada 60 dias."; exit 0; fi
+          NOVO=$(node renovar-token.js)
+          echo "::add-mask::$NOVO"
+          gh secret set IG_TOKEN --body "$NOVO" --repo "$GITHUB_REPOSITORY"

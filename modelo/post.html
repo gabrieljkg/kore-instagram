@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Post Instagram Kore PDV</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  /* Formato retrato 4:5 — o que mais ocupa espaço no feed do Instagram */
+  body { width: 1080px; height: 1350px; position: relative; }
+  .topo { position: absolute; top: 60px; left: 70px; right: 70px; }
+  .selo { margin-top: 44px; font-size: 24px; color: #5FE3A1; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; }
+  h1 { margin-top: 14px; font-size: 72px; line-height: 1.06; font-weight: 800; letter-spacing: -1.5px; }
+  .sub { margin-top: 22px; font-size: 31px; color: var(--cinza); line-height: 1.38; }
+
+  .tela { position: absolute; left: 110px; right: 110px; top: 565px; height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+  .tela .monitor img { width: auto; max-width: 832px; max-height: 440px; }
+  .tela .pe { width: 200px; } .tela .base { width: 340px; }
+  .chips { position: absolute; left: 70px; right: 70px; top: 1105px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .chips .chip { font-size: 24px; }
+
+  .lista { position: absolute; left: 70px; right: 70px; top: 600px; display: flex; flex-direction: column; gap: 22px; }
+  .item { display: flex; gap: 22px; align-items: flex-start; background: rgba(255,255,255,.07);
+          border: 1px solid rgba(255,255,255,.14); border-radius: 22px; padding: 24px 28px; }
+  .item .num { flex: none; width: 56px; height: 56px; border-radius: 16px; background: var(--verde);
+               display: grid; place-items: center; font-size: 30px; font-weight: 800; }
+  .item .txt { font-size: 30px; line-height: 1.32; }
+  .item .txt small { display: block; font-size: 23px; color: var(--cinza); margin-top: 4px; }
+
+  .grande { position: absolute; left: 70px; right: 70px; top: 640px; font-size: 124px; font-weight: 800; line-height: 1; }
+  .grande small { display: block; font-size: 38px; font-weight: 600; color: var(--cinza); margin-top: 20px; line-height: 1.3; }
+
+  .rodape { position: absolute; left: 70px; right: 70px; bottom: 56px; display: flex; align-items: center; justify-content: space-between; }
+  .botao { font-size: 30px; padding: 22px 36px; }
+  .arroba { font-size: 28px; font-weight: 700; color: var(--cinza); text-align: right; line-height: 1.35; }
+  .arroba b { color: #fff; font-size: 32px; }
+</style></head>
+<body>
+<div class="fundo"></div>
+<div class="topo">
+  <div class="marca"><div class="logo"><b>K</b><i></i></div><div class="nome">KORE PDV<small>SISTEMA PARA COMÉRCIO</small></div></div>
+  <div class="selo" id="selo"></div>
+  <h1 id="titulo"></h1>
+  <div class="sub" id="sub"></div>
+</div>
+<div id="corpo"></div>
+<div class="rodape">
+  <span class="botao" id="cta">TESTE GRÁTIS 7 DIAS</span>
+  <div class="arroba"><b>@kore_automacao</b><br>chame no direct</div>
+</div>
+<script>
+  // Os dados do post chegam pelo endereço (#...) — quem monta é o gerar-artes.js
+  const p = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+  const $ = id => document.getElementById(id);
+  $('selo').textContent = p.selo || '';
+  $('titulo').innerHTML = p.titulo;          // aceita <span class="destaque">
+  $('sub').textContent = p.sub || '';
+  if (p.cta) $('cta').textContent = p.cta;
+  const corpo = $('corpo');
+  if (p.tipo === 'tela') {
+    corpo.innerHTML = `<div class="tela"><div class="monitor"><img src="telas/${p.tela}.png"></div><div class="pe"></div><div class="base"></div></div>`;
+    if (p.chips) corpo.innerHTML += `<div class="chips">${p.chips.map(c => `<span class="chip">${c}</span>`).join('')}</div>`;
+  } else if (p.tipo === 'lista') {
+    corpo.innerHTML = `<div class="lista">${p.itens.map((it, i) =>
+      `<div class="item"><div class="num">${i + 1}</div><div class="txt">${it[0]}${it[1] ? `<small>${it[1]}</small>` : ''}</div></div>`).join('')}</div>`;
+  } else if (p.tipo === 'grande') {
+    corpo.innerHTML = `<div class="grande">${p.grande}<small>${p.grandeSub || ''}</small></div>`;
+  }
+</script>
+</body></html>

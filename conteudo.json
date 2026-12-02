@@ -1,0 +1,243 @@
+{
+  "repetirQuandoAcabar": true,
+  "hashtags": "#korepdv #sistemapdv #frentedecaixa #controledeestoque #automacaocomercial #mercadinho #comercio #pequenasempresas #empreendedorismo #varejo",
+  "posts": [
+    {
+      "id": "01-conheca",
+      "arte": {
+        "tipo": "tela",
+        "tela": "pdv",
+        "selo": "Prazer, Kore PDV",
+        "titulo": "Caixa, estoque e <span class=\"destaque\">financeiro</span> em um só sistema.",
+        "sub": "Feito para mercadinho, loja, conveniência, padaria e depósito.",
+        "chips": [
+          "Frente de caixa",
+          "Estoque",
+          "Lucro real"
+        ]
+      },
+      "legenda": "Prazer, somos o Kore PDV! 👋\n\nUm sistema de caixa e estoque pensado para o pequeno e médio comércio:\n✅ Frente de caixa rápida com leitor de código de barras\n✅ Estoque que baixa sozinho a cada venda\n✅ Relatório de lucro e margem de verdade\n✅ Login para cada operador\n\nTeste grátis por 7 dias na sua loja.\n👉 Chame no direct e peça uma demonstração."
+    },
+    {
+      "id": "02-lucro",
+      "arte": {
+        "tipo": "tela",
+        "tela": "financeiro",
+        "selo": "Pergunta sincera",
+        "titulo": "Você sabe quanto a sua loja <span class=\"destaque\">lucrou</span> este mês?",
+        "sub": "Faturamento é diferente de lucro. O Kore PDV mostra os dois.",
+        "chips": [
+          "Por dia",
+          "Por mês",
+          "Por operador"
+        ]
+      },
+      "legenda": "Vender muito não é o mesmo que lucrar muito. 💰\n\nNo Kore PDV você vê em poucos cliques:\n📊 Faturamento\n📦 Custo das mercadorias vendidas\n💵 Lucro e margem\n\nPor dia, por mês e por operador. Sem planilha, sem caderno.\n\n👉 Quer ver na prática? Chame no direct."
+    },
+    {
+      "id": "03-caderno",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Ainda no caderno?",
+        "titulo": "3 sinais de que sua loja <span class=\"destaque\">precisa de um sistema</span>",
+        "sub": "Se você se identificou com um deles, está na hora.",
+        "itens": [
+          [
+            "O caixa nunca fecha certinho",
+            "e ninguém sabe onde foi a diferença"
+          ],
+          [
+            "Você só descobre que acabou na hora de vender",
+            "estoque controlado “de cabeça”"
+          ],
+          [
+            "No fim do mês não sabe se lucrou",
+            "só sabe quanto entrou"
+          ]
+        ]
+      },
+      "legenda": "Se a sua loja tem pelo menos um desses sinais, um sistema de caixa vai mudar a sua rotina. 📒➡️💻\n\n1️⃣ O caixa nunca fecha certinho\n2️⃣ Produto acaba e você só descobre na hora da venda\n3️⃣ No fim do mês você sabe quanto entrou, mas não quanto lucrou\n\nO Kore PDV resolve os três. E você testa 7 dias grátis.\n👉 Chame no direct."
+    },
+    {
+      "id": "04-caixa",
+      "arte": {
+        "tipo": "tela",
+        "tela": "caixa",
+        "selo": "Controle de caixa",
+        "titulo": "Abertura, sangria e fechamento <span class=\"destaque\">sem diferença</span>.",
+        "sub": "Cada movimento do caixa fica registrado, com hora e operador.",
+        "chips": [
+          "Abertura",
+          "Sangria",
+          "Fechamento"
+        ]
+      },
+      "legenda": "Fechar o caixa e a conta não bater é uma dor de cabeça comum. 😩\n\nNo Kore PDV:\n🔓 Abertura de caixa com valor inicial\n💸 Sangria registrada\n🔒 Fechamento com conferência de dinheiro, PIX e cartão\n\nTudo com hora e nome do operador.\n👉 Teste grátis por 7 dias. Chame no direct."
+    },
+    {
+      "id": "05-operadores",
+      "arte": {
+        "tipo": "tela",
+        "tela": "autorizacao",
+        "selo": "Equipe sob controle",
+        "titulo": "Desconto alto ou cancelamento? <span class=\"destaque\">Só com a senha do gerente.</span>",
+        "sub": "Cada funcionário entra com o próprio login.",
+        "chips": [
+          "Login por operador",
+          "Senha do gerente"
+        ]
+      },
+      "legenda": "Tem mais de um funcionário no caixa e não sabe quem deu aquele desconto? 🤔\n\nNo Kore PDV:\n👤 Cada operador entra com o próprio login\n🔐 Cancelar venda ou dar desconto alto só com a senha do gerente\n📋 Relatório de vendas por operador\n\n👉 Chame no direct e peça uma demonstração."
+    },
+    {
+      "id": "06-entrada-xml",
+      "arte": {
+        "tipo": "tela",
+        "tela": "entrada_xml",
+        "selo": "Chega de digitar nota",
+        "titulo": "Entrada de estoque pelo <span class=\"destaque\">XML da nota</span> do fornecedor.",
+        "sub": "Os produtos e quantidades entram no estoque de uma vez.",
+        "chips": [
+          "Menos digitação",
+          "Menos erro"
+        ]
+      },
+      "legenda": "Chegou mercadoria? Não precisa digitar item por item. 📦\n\nNo Kore PDV você importa o XML da nota do fornecedor e o estoque é atualizado de uma vez, com quantidade e custo.\n\nMenos tempo digitando, menos erro no estoque.\n👉 Teste 7 dias grátis. Chame no direct."
+    },
+    {
+      "id": "07-contador",
+      "arte": {
+        "tipo": "tela",
+        "tela": "contador",
+        "selo": "Seu contador agradece",
+        "titulo": "Os XML do mês para o contador <span class=\"destaque\">em um arquivo só</span>.",
+        "sub": "Escolha o período e pronto: tudo num ZIP.",
+        "chips": [
+          "XML em ZIP",
+          "Por período"
+        ]
+      },
+      "legenda": "Todo mês o contador pede os XML e começa a correria? 😅\n\nNo Kore PDV você escolhe o período e o sistema gera um ZIP com todos os XML das notas, prontinho para enviar ao contador.\n\n👉 Quer ver funcionando? Chame no direct."
+    },
+    {
+      "id": "08-estoque-parado",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Dica de gestão",
+        "titulo": "Estoque parado é <span class=\"amarelo\">dinheiro parado</span>.",
+        "sub": "Saber o que vende e o que encalha muda as suas compras.",
+        "grande": "Compre o que <span class=\"amarelo\">gira</span>.",
+        "grandeSub": "Com o estoque baixando a cada venda, você vê o que vende e o que encalha."
+      },
+      "legenda": "Dica de gestão para o seu comércio: estoque parado é dinheiro parado. 💡\n\nQuando o estoque baixa sozinho a cada venda, fica fácil ver:\n✅ O que vende mais\n✅ O que está acabando\n❌ O que está encalhado\n\nAssim você compra melhor e não prende dinheiro na prateleira.\nO Kore PDV faz isso por você. 👉 Chame no direct."
+    },
+    {
+      "id": "09-varios-caixas",
+      "arte": {
+        "tipo": "tela",
+        "tela": "menu",
+        "selo": "Cresceu? A gente acompanha",
+        "titulo": "Vários caixas na mesma loja, <span class=\"destaque\">um só estoque</span>.",
+        "sub": "Todos os caixas da rede usam o mesmo cadastro, em tempo real.",
+        "chips": [
+          "Vários caixas",
+          "Rede local",
+          "Tempo real"
+        ]
+      },
+      "legenda": "Sua loja tem (ou vai ter) mais de um caixa? 🖥️🖥️\n\nNo Kore PDV todos os caixas ficam ligados ao mesmo banco de dados:\n🔄 Mesmo estoque\n🔄 Mesmos preços\n🔄 Relatórios juntos\n\nE cada caixa tem o seu próprio controle de abertura e fechamento.\n👉 Chame no direct."
+    },
+    {
+      "id": "10-por-operador",
+      "arte": {
+        "tipo": "tela",
+        "tela": "financeiro_operador",
+        "selo": "Relatórios",
+        "titulo": "Quanto <span class=\"destaque\">cada operador</span> vendeu hoje?",
+        "sub": "Vendas por operador e por forma de pagamento.",
+        "chips": [
+          "Por operador",
+          "Por pagamento"
+        ]
+      },
+      "legenda": "Quem vendeu mais hoje? Quanto entrou no PIX e quanto no cartão? 📋\n\nO Kore PDV mostra tudo separado por operador e por forma de pagamento. Informação para você tomar decisão, não para adivinhar.\n\n👉 Teste grátis 7 dias. Chame no direct."
+    },
+    {
+      "id": "11-balanca",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Açougue, padaria, hortifrúti",
+        "titulo": "Vende por <span class=\"destaque\">peso</span>? O Kore PDV também.",
+        "sub": "Integração com balança e leitura de etiqueta.",
+        "itens": [
+          [
+            "Venda por quilo no caixa",
+            "produto em KG pede o peso na hora"
+          ],
+          [
+            "Integração com balança",
+            "Toledo, Filizola, Urano e outras"
+          ],
+          [
+            "Etiqueta de balança",
+            "leitura do código com peso ou preço"
+          ]
+        ]
+      },
+      "legenda": "Tem açougue, padaria, hortifrúti ou vende a granel? ⚖️\n\nO Kore PDV vende por peso:\n✅ Produto em KG pede o peso no caixa\n✅ Lê o peso direto da balança (Toledo, Filizola, Urano e outras)\n✅ Lê a etiqueta da balança etiquetadora\n\n👉 Chame no direct e veja funcionando."
+    },
+    {
+      "id": "12-pagamentos",
+      "arte": {
+        "tipo": "tela",
+        "tela": "pdv",
+        "selo": "Frente de caixa",
+        "titulo": "Dinheiro, PIX, débito e crédito <span class=\"destaque\">na mesma venda</span>.",
+        "sub": "Leitor de código de barras e cupom na impressora térmica.",
+        "chips": [
+          "Dinheiro",
+          "PIX",
+          "Cartão"
+        ]
+      },
+      "legenda": "Caixa rápido = fila andando. 🛒\n\nNa frente de caixa do Kore PDV:\n⚡ Leitor de código de barras\n💳 Dinheiro, PIX, débito e crédito\n🧾 Cupom na impressora térmica\n\nSimples para o operador aprender no primeiro dia.\n👉 Teste 7 dias grátis. Chame no direct."
+    },
+    {
+      "id": "13-fiscal",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Parte fiscal",
+        "titulo": "Pronto para <span class=\"destaque\">NFC-e e NF-e</span>.",
+        "sub": "Emissão de notas direto do sistema, com o seu certificado digital A1.",
+        "itens": [
+          [
+            "Cupom fiscal (NFC-e) no caixa",
+            "na hora da venda"
+          ],
+          [
+            "Nota fiscal (NF-e) e devolução",
+            "com DANFE para imprimir"
+          ],
+          [
+            "Consulta de CNPJ automática",
+            "busca o cadastro na Receita"
+          ]
+        ]
+      },
+      "legenda": "Precisa emitir nota no seu comércio? 🧾\n\nO Kore PDV está pronto para:\n✅ NFC-e (cupom fiscal) na hora da venda\n✅ NF-e e nota de devolução, com DANFE\n✅ Consulta de CNPJ automática na Receita\n\nA emissão usa o certificado digital A1 da sua empresa. A gente te ajuda a configurar.\n👉 Chame no direct."
+    },
+    {
+      "id": "14-teste-gratis",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Sem compromisso",
+        "titulo": "Teste o Kore PDV <span class=\"destaque\">7 dias grátis</span> na sua loja.",
+        "sub": "A gente instala e treina a sua equipe.",
+        "grande": "7 dias",
+        "grandeSub": "Instalação, treinamento e suporte.<br>Depois, assinatura mensal que não pesa no bolso.",
+        "cta": "CHAME NO DIRECT"
+      },
+      "legenda": "Que tal testar antes de decidir? 🎁\n\nO Kore PDV tem 7 dias grátis na sua loja:\n🛠 A gente instala\n👨‍🏫 Treina a sua equipe\n💬 Dá suporte\n\nGostou? Segue com uma assinatura mensal que não pesa no bolso.\n👉 Chame no direct e agende a sua demonstração."
+    }
+  ]
+}

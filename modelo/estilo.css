@@ -1,0 +1,57 @@
+/* Identidade visual Kore PDV — mesmas cores do sistema */
+:root {
+  --azul: #154C8C;
+  --azul-escuro: #0B2A50;
+  --azul-noite: #071B34;
+  --verde: #19A35F;
+  --amarelo: #F2A900;
+  --branco: #FFFFFF;
+  --cinza: #C9D6E8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", "Segoe UI Variable", Arial, sans-serif;
+  color: var(--branco);
+  background: var(--azul-noite);
+  overflow: hidden;
+}
+.fundo {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(25,163,95,.28), transparent 38%),
+    radial-gradient(circle at 0% 100%, rgba(21,76,140,.85), transparent 55%),
+    linear-gradient(160deg, #0E3461 0%, #071B34 70%);
+}
+.marca { display: flex; align-items: center; gap: 18px; }
+.logo {
+  width: 74px; height: 74px; border-radius: 18px; background: var(--azul);
+  display: grid; place-items: center; position: relative;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35); border: 2px solid rgba(255,255,255,.18);
+}
+.logo b { font-size: 46px; font-weight: 800; line-height: 1; }
+.logo i { position: absolute; left: 14px; right: 14px; bottom: 11px; height: 5px; border-radius: 3px; background: var(--verde); }
+.marca .nome { font-size: 34px; font-weight: 800; letter-spacing: .5px; }
+.marca .nome small { display: block; font-size: 17px; font-weight: 600; color: var(--cinza); letter-spacing: 2px; }
+.destaque { color: #5FE3A1; }
+.amarelo { color: var(--amarelo); }
+.chip {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.22);
+  border-radius: 999px; padding: 10px 20px; font-weight: 600;
+}
+.chip::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--verde); }
+.botao {
+  display: inline-block; background: var(--verde); color: #fff; font-weight: 800;
+  border-radius: 16px; box-shadow: 0 10px 30px rgba(25,163,95,.45);
+}
+/* "monitor" com a tela do sistema */
+.monitor {
+  background: #0D1117; border-radius: 18px; padding: 14px 14px 18px;
+  box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 2px rgba(255,255,255,.08);
+}
+.monitor img { display: block; width: 100%; border-radius: 6px; }
+.pe {
+  width: 22%; height: 26px; margin: 0 auto; background: linear-gradient(#1b2330, #0d1117);
+  clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%);
+}
+.base { width: 38%; height: 10px; margin: 0 auto; border-radius: 6px; background: #1b2330; }
