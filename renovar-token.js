@@ -8,7 +8,8 @@
 //
 // Token de usuário de longa duração vale ~60 dias e é trocado por um novo (fb_exchange_token).
 // Token de Página gerado a partir de um token de longa duração não vence: nesse caso o
-// mesmo token é devolvido sem mudanças.
+// mesmo token é devolvido sem mudanças. O mesmo vale para token de Usuário do Sistema
+// (Gerenciador de Negócios) com validade "Nunca", e quando META_APP_ID/SECRET não existem.
 const API = 'https://graph.facebook.com/v23.0';
 const token = (process.env.IG_TOKEN || '').trim();
 const appId = (process.env.META_APP_ID || '').trim();
@@ -41,7 +42,15 @@ async function get(caminho, params) {
     return;
   }
 
-  if (!appId || !appSecret) falhar('META_APP_ID e META_APP_SECRET são necessários para renovar um token EAA... de usuário.');
+  if (!appId || !appSecret) {
+    // Sem as chaves do app não dá para renovar (nem confirmar a validade). Isso é normal com
+    // token de Usuário do Sistema que "nunca expira": mantém o token atual, sem falhar.
+    console.error('Aviso: META_APP_ID/META_APP_SECRET não configurados. Token mantido sem renovar.\n' +
+      '  Se for token de Usuário do Sistema com validade "Nunca", está tudo certo.\n' +
+      '  Se for token de usuário de 60 dias, configure esses secrets para renovar sozinho.');
+    process.stdout.write(token);
+    return;
+  }
 
   try {
     const j = await get('/oauth/access_token', {
