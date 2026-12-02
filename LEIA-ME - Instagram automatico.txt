@@ -9,7 +9,7 @@ posts\                -> as artes prontas (JPG 1080x1350) — 1 por post
 conteudo.json         -> a FILA: arte + legenda de cada post, na ordem
 publicados.json       -> histórico do que já foi publicado (o robô atualiza)
 publicar.js           -> o robô que publica o próximo post da fila
-renovar-token.js      -> renova o token do Instagram (vale 60 dias)
+renovar-token.js      -> renova o token EAA... da Meta (vale 60 dias)
 gerar-artes.js        -> gera as artes de novo (node gerar-artes.js)
 modelo\               -> modelo visual das artes + telas do sistema
 .github\workflows\    -> o agendamento (9h e 19h, horário de Brasília)
@@ -20,16 +20,27 @@ repetir do mais antigo (repetirQuandoAcabar). Peça ao Claude mais posts.
 
 PASSO 1 — CRIAR O APP NA META E PEGAR O TOKEN
 ---------------------------------------------------------------------
+(Login unificado da Meta: o token começa com EAA...)
+Antes: o @kore_automacao precisa ser conta Profissional e estar LIGADO
+a uma Página do Facebook (Página -> Configurações -> Contas vinculadas).
 1. Entre em https://developers.facebook.com  -> "Meus apps" -> "Criar app".
-2. Caso de uso: "Gerenciar mensagens e conteúdo no Instagram".
    Tipo: Empresa. Dê o nome "Kore Instagram".
-3. No painel do app: "Casos de uso" -> Instagram -> "Configuração da API
-   com login do Instagram".
-4. Em "Gerar tokens de acesso" clique em "Adicionar conta" e entre com
-   o @kore_automacao. Autorize as permissões:
-     instagram_business_basic  e  instagram_business_content_publish
-5. Clique em "Gerar token" e COPIE o token (começa com IG...).
+2. Abra o Explorador da Graph API:
+   https://developers.facebook.com/tools/explorer
+   Escolha o app "Kore Instagram" e "Token do usuário". Adicione:
+     instagram_basic, instagram_content_publish,
+     pages_show_list, pages_read_engagement
+3. "Generate Access Token" e autorize a Página e o Instagram.
+   Esse token (EAA...) dura só 1-2 horas.
+4. Estenda para 60 dias: cole o token em
+   https://developers.facebook.com/tools/debug/accesstoken
+   e clique em "Estender token de acesso". COPIE o token novo (EAA...).
    Guarde em lugar seguro. NÃO mande esse token para ninguém.
+5. Anote em Configurações do app -> Básico: "ID do aplicativo" e
+   "Chave secreta do aplicativo" (usados para renovar o token).
+   O robô descobre sozinho a conta do Instagram ligada ao token.
+   Se o token tiver mais de uma conta, crie em Settings -> Secrets and
+   variables -> Actions -> aba "Variables": IG_USERNAME = kore_automacao.
    (O app pode ficar em modo "Desenvolvimento": como você é o dono da
    conta, publicar na sua própria conta funciona sem revisão da Meta.)
 
@@ -48,7 +59,9 @@ PASSO 3 — GUARDAR O TOKEN NO GITHUB
 ---------------------------------------------------------------------
 No repositório: Settings -> Secrets and variables -> Actions ->
 "New repository secret":
-   Nome:  IG_TOKEN       Valor: o token do Passo 1
+   Nome:  IG_TOKEN         Valor: o token EAA... do Passo 1
+   Nome:  META_APP_ID      Valor: o ID do aplicativo
+   Nome:  META_APP_SECRET  Valor: a chave secreta do aplicativo
 
 
 PASSO 4 — TESTAR
@@ -63,7 +76,8 @@ Depois disso ele roda sozinho todo dia às 9h e às 19h
 
 PASSO 5 (RECOMENDADO) — RENOVAÇÃO AUTOMÁTICA DO TOKEN
 ---------------------------------------------------------------------
-O token do Instagram vence em 60 dias. Para o robô renovar sozinho
+O token EAA... vence em 60 dias (precisa de META_APP_ID e
+META_APP_SECRET do Passo 3). Para o robô renovar sozinho
 toda segunda-feira:
 1. GitHub -> sua foto -> Settings -> Developer settings ->
    Personal access tokens -> Fine-grained tokens -> Generate new token.
@@ -84,5 +98,13 @@ SE DER ERRO (aba Actions mostra a mensagem)
                                não foi enviada para a pasta posts.
 - "code 190"                -> token vencido/inválido: gere outro (Passo 1).
 - "code 10" ou "code 200"   -> faltou autorizar a permissão
-                               instagram_business_content_publish.
+                               instagram_content_publish.
+- "nenhuma conta do Instagram vinculada" -> o Instagram não está ligado
+                               à Página, ou faltou pages_show_list /
+                               instagram_basic no token.
+
+CARROSSEL
+---------------------------------------------------------------------
+No conteudo.json, coloque no post:  "imagens": ["15-a", "15-b", "15-c"]
+(2 a 10 arquivos da pasta posts). Sem "imagens", sai imagem única.
 - Limite da Meta: 50 posts por dia (estamos usando 2).
