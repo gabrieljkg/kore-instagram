@@ -80,6 +80,22 @@ async function descobrirConta() {
   } catch (e) { erroUsuario = e; }
 
   if (!contas.length) {
+    // Token de Usuário do Sistema (Gerenciador de Negócios): as Páginas vêm em /me/assigned_pages.
+    try {
+      const { data = [] } = await api('GET', '/me/assigned_pages', { fields: 'id,name', limit: '100' });
+      for (const p of data) {
+        try {
+          const pg = await api('GET', `/${p.id}`, { fields: `name,${CAMPOS_IG}` });
+          if (pg.instagram_business_account) contas.push({ ...pg.instagram_business_account, pagina: pg.name || p.name });
+        } catch (e) {
+          erroUsuario = new Error(`a Página "${p.name}" está atribuída ao token, mas a Meta não deixou ler o Instagram dela. ` +
+            `Gere o token com pages_read_engagement e pages_show_list. (${e.message})`);
+        }
+      }
+    } catch (e) { if (!erroUsuario) erroUsuario = e; }
+  }
+
+  if (!contas.length) {
     // Token de Página: o próprio /me é a Página.
     try {
       const pg = await api('GET', '/me', { fields: `id,name,${CAMPOS_IG}` });
