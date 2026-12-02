@@ -12,6 +12,10 @@ on:
         description: "Só testar (não publica)"
         type: boolean
         default: true
+      post:
+        description: "Id de um post específico (opcional, ex.: 15-fechar-caixa)"
+        type: string
+        default: ""
 
 permissions:
   contents: write           # para salvar o publicados.json
@@ -33,7 +37,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USERNAME: ${{ vars.IG_USERNAME }}
-        run: node publicar.js ${{ inputs.teste && '--teste' || '' }}
+        run: node publicar.js ${{ inputs.teste && '--teste' || '' }} ${{ inputs.post && format('--id {0}', inputs.post) || '' }}
       - name: Salvar histórico
         run: |
           git config user.name "robo-instagram"

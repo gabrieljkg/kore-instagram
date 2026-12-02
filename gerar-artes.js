@@ -18,14 +18,24 @@ const so = process.argv[2];
 const modelo = pathToFileURL(path.join(raiz, 'modelo', 'post.html')).href;
 fs.mkdirSync(path.join(raiz, 'posts'), { recursive: true });
 
-for (const p of posts) {
-  if (so && p.id !== so) continue;
-  const saida = path.join(raiz, 'posts', `${p.id}.jpg`);
-  const url = modelo + '#' + encodeURIComponent(JSON.stringify(p.arte));
+function gerar(arte, nome) {
+  const saida = path.join(raiz, 'posts', `${nome}.jpg`);
+  const url = modelo + '#' + encodeURIComponent(JSON.stringify(arte));
   execFileSync(CHROME, [
     '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
     '--allow-file-access-from-files', '--virtual-time-budget=2000',
     '--window-size=1080,1350', `--screenshot=${saida}`, url,
   ], { stdio: 'ignore' });
   console.log('ok', path.relative(raiz, saida));
+}
+
+for (const p of posts) {
+  if (so && p.id !== so) continue;
+  if (Array.isArray(p.carrossel)) {
+    // Carrossel: um arquivo por slide -> posts/<id>-1.jpg, <id>-2.jpg ...
+    p.carrossel.forEach((arte, i) =>
+      gerar({ ...arte, pagina: `${i + 1}/${p.carrossel.length}` }, `${p.id}-${i + 1}`));
+  } else {
+    gerar(p.arte, p.id);
+  }
 }

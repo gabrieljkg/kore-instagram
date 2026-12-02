@@ -30,6 +30,9 @@
   .botao { font-size: 30px; padding: 22px 36px; }
   .arroba { font-size: 28px; font-weight: 700; color: var(--cinza); text-align: right; line-height: 1.35; }
   .arroba b { color: #fff; font-size: 32px; }
+  .pagina { position: absolute; top: 72px; right: 70px; font-size: 24px; font-weight: 700; color: var(--cinza);
+            background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 8px 18px; }
+  .botao.arraste { background: rgba(255,255,255,.12); box-shadow: none; }
 </style></head>
 <body>
 <div class="fundo"></div>
@@ -52,6 +55,14 @@
   $('titulo').innerHTML = p.titulo;          // aceita <span class="destaque">
   $('sub').textContent = p.sub || '';
   if (p.cta) $('cta').textContent = p.cta;
+  // Carrossel: contador "1/5" no canto e, fora do último slide, "ARRASTE →" no botão
+  if (p.pagina) {
+    const [n, total] = p.pagina.split('/').map(Number);
+    const tag = document.createElement('div');
+    tag.className = 'pagina'; tag.textContent = p.pagina;
+    document.body.appendChild(tag);
+    if (n < total && !p.cta) { $('cta').textContent = 'ARRASTE  →'; $('cta').classList.add('arraste'); }
+  }
   const corpo = $('corpo');
   if (p.tipo === 'tela') {
     corpo.innerHTML = `<div class="tela"><div class="monitor"><img src="telas/${p.tela}.png"></div><div class="pe"></div><div class="base"></div></div>`;

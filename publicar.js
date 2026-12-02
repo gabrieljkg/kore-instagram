@@ -137,7 +137,9 @@ function escolherPost(conteudo, publicados) {
 }
 
 function imagensDoPost(post) {
-  const nomes = Array.isArray(post.imagens) && post.imagens.length ? post.imagens : [post.id];
+  const nomes = Array.isArray(post.imagens) && post.imagens.length ? post.imagens
+    : Array.isArray(post.carrossel) ? post.carrossel.map((_, i) => `${post.id}-${i + 1}`)
+    : [post.id];
   return nomes.map(n => `${baseImg}/${/\.(jpe?g|png)$/i.test(n) ? n : n + '.jpg'}`);
 }
 
