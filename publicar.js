@@ -166,7 +166,8 @@ async function aguardarContainer(id) {
   const imagens = imagensDoPost(post);
   const carrossel = imagens.length > 1;
   if (imagens.length > 10) falhar(`post ${post.id} tem ${imagens.length} imagens; o carrossel aceita no máximo 10.`);
-  const legenda = `${post.legenda}\n\n${conteudo.hashtags || ''}`.trim();
+  // legenda do post + rodapé comum (WhatsApp/cidades) + hashtags
+  const legenda = [post.legenda, conteudo.rodape, conteudo.hashtags].filter(Boolean).join('\n\n').trim();
   if (legenda.length > 2200) falhar(`legenda do post ${post.id} passa de 2200 caracteres.`);
 
   // Confere se as imagens estão acessíveis na internet (a Meta precisa baixar elas)
