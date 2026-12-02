@@ -13,6 +13,10 @@
 // Uso:  node publicar.js          -> publica o próximo post
 //       node publicar.js --teste  -> só mostra qual seria o próximo, confere a(s) imagem(ns) e o token, NÃO publica
 //       node publicar.js --id 05-operadores -> publica um post específico
+//       node publicar.js --story  -> publica o Story (imagem vertical posts/stories/<id>.jpg) do último
+//                                    post do feed e, se VIDEO_URL vier, o mesmo vídeo como Reels.
+//                                    Aceita --teste e --id. Histórico em stories.json.
+//       node publicar.js --qual-story -> só imprime o id do post que o --story usaria (sem token)
 //
 // Carrossel: no conteudo.json, dê ao post  "imagens": ["05-a", "05-b", ...]  (2 a 10 arquivos
 // da pasta posts/, com ou sem .jpg). Sem "imagens", publica a imagem única posts/<id>.jpg.
@@ -25,6 +29,10 @@ const ARQ_PUBLICADOS = path.join(raiz, 'publicados.json');
 const args = process.argv.slice(2);
 const TESTE = args.includes('--teste');
 const ID_FORCADO = args.includes('--id') ? args[args.indexOf('--id') + 1] : null;
+const STORY = args.includes('--story');
+const QUAL_STORY = args.includes('--qual-story');
+const ARQ_STORIES = path.join(raiz, 'stories.json');
+const VIDEO_URL = (process.env.VIDEO_URL || '').trim();
 
 const token = (process.env.IG_TOKEN || '').trim();
 const baseImg = (process.env.IMG_BASE_URL ||
@@ -144,23 +152,92 @@ function imagensDoPost(post) {
 }
 
 // Espera a Meta processar um container de mídia.
-async function aguardarContainer(id) {
-  for (let i = 0; i < 20; i++) {
-    const { status_code } = await api('GET', `/${id}`, { fields: 'status_code' });
+async function aguardarContainer(id, tentativas = 20, intervalo = 3000) {
+  for (let i = 0; i < tentativas; i++) {
+    const { status_code, status } = await api('GET', `/${id}`, { fields: 'status_code,status' });
     if (status_code === 'FINISHED') return;
-    if (status_code === 'ERROR' || status_code === 'EXPIRED') falhar(`processamento da mídia ${id}: ${status_code}`);
-    await esperar(3000);
+    if (status_code === 'ERROR' || status_code === 'EXPIRED') falhar(`processamento da mídia ${id}: ${status_code} ${status || ''}`);
+    await esperar(intervalo);
   }
   falhar(`a Meta não terminou de processar a mídia ${id} a tempo.`);
 }
 
+const lerJson = (arq, padrao) => (fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, 'utf8')) : padrao);
+
+// Story do dia = o post do feed publicado por último (o das 9h), se ainda não teve Story.
+function escolherStory(conteudo, publicados, stories) {
+  const id = ID_FORCADO || (publicados.length ? publicados[publicados.length - 1].id : null);
+  if (!id) return null;
+  const post = conteudo.posts.find(p => p.id === id);
+  if (!post) falhar(`post "${id}" não existe no conteudo.json`);
+  if (!ID_FORCADO) {
+    const ultimoFeed = Date.parse(publicados[publicados.length - 1].quando);
+    if (stories.some(s => s.id === id && Date.parse(s.quando) > ultimoFeed)) return null;
+  }
+  return post;
+}
+
+async function publicarStory(conteudo, publicados) {
+  const stories = lerJson(ARQ_STORIES, []);
+  const post = escolherStory(conteudo, publicados, stories);
+  if (!post) { console.log('Nenhum post novo no feed desde o último Story. Nada a publicar.'); return; }
+
+  const imgStory = `${baseImg}/stories/${post.id}.jpg`;
+  const legenda = [post.legenda, conteudo.rodape, conteudo.hashtags].filter(Boolean).join('\n\n').trim();
+  for (const u of [imgStory, VIDEO_URL].filter(Boolean)) {
+    const head = await fetch(u, { method: 'HEAD' });
+    if (!head.ok) falhar(`arquivo não encontrado no endereço público: ${u} (HTTP ${head.status})`);
+  }
+
+  const conta = await descobrirConta();
+  console.log(`Conta: @${conta.username} | Story do post: ${post.id}\nImagem do Story: ${imgStory}` +
+    (VIDEO_URL ? `\nVídeo do Reels: ${VIDEO_URL}` : '\n(sem VIDEO_URL: Reels não será publicado)'));
+  if (TESTE) { console.log('\n--- MODO TESTE (nada publicado) ---'); return; }
+
+  const registro = { id: post.id, quando: new Date().toISOString() };
+
+  // Story (imagem vertical)
+  const { id: cStory } = await api('POST', `/${conta.id}/media`, { media_type: 'STORIES', image_url: imgStory });
+  await aguardarContainer(cStory);
+  ({ id: registro.story } = await api('POST', `/${conta.id}/media_publish`, { creation_id: cStory }));
+  console.log(`STORY PUBLICADO: ${registro.story}`);
+
+  // Reels (o mesmo material em vídeo). Falha aqui não desfaz o Story.
+  if (VIDEO_URL) {
+    try {
+      const { id: cReel } = await api('POST', `/${conta.id}/media`,
+        { media_type: 'REELS', video_url: VIDEO_URL, caption: legenda, share_to_feed: 'false' });
+      await aguardarContainer(cReel, 60, 5000);   // vídeo demora mais: até 5 min
+      ({ id: registro.reels } = await api('POST', `/${conta.id}/media_publish`, { creation_id: cReel }));
+      const { permalink } = await api('GET', `/${registro.reels}`, { fields: 'permalink' }).catch(() => ({}));
+      registro.link = permalink || null;
+      console.log(`REELS PUBLICADO: ${permalink || registro.reels}`);
+    } catch (e) {
+      registro.erroReels = e.message;
+      console.error('AVISO: Story publicado, mas o Reels falhou: ' + e.message);
+    }
+  }
+
+  stories.push(registro);
+  fs.writeFileSync(ARQ_STORIES, JSON.stringify(stories, null, 2) + '\n');
+  if (registro.erroReels) process.exitCode = 1;
+}
+
 (async () => {
+  if (QUAL_STORY) {
+    const conteudo = lerJson(path.join(raiz, 'conteudo.json'), { posts: [] });
+    const p = escolherStory(conteudo, lerJson(ARQ_PUBLICADOS, []), lerJson(ARQ_STORIES, []));
+    if (p) process.stdout.write(p.id);
+    return;
+  }
   if (!token) falhar('variável IG_TOKEN não definida.');
   if (/^IG/.test(token)) falhar('IG_TOKEN começa com "IG" (token antigo do Instagram Login). Gere um token EAA... pelo login do Facebook.');
   if (!baseImg) falhar('defina IMG_BASE_URL (endereço público da pasta posts).');
 
   const conteudo = JSON.parse(fs.readFileSync(path.join(raiz, 'conteudo.json'), 'utf8'));
   const publicados = fs.existsSync(ARQ_PUBLICADOS) ? JSON.parse(fs.readFileSync(ARQ_PUBLICADOS, 'utf8')) : [];
+
+  if (STORY) return publicarStory(conteudo, publicados);
 
   const post = escolherPost(conteudo, publicados);
   if (!post) { console.log('A fila acabou e repetirQuandoAcabar=false. Nada a publicar.'); return; }

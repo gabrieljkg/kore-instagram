@@ -3,11 +3,17 @@ name: Publicar no Instagram
 on:
   schedule:
     # Horário do GitHub é UTC. Brasília/Tocantins = UTC-3.
-    - cron: "0 12 * * *"   # 09:00
-    - cron: "0 22 * * *"   # 19:00
+    - cron: "0 12 * * *"   # 09:00 -> post no feed
+    - cron: "0 15 * * *"   # 12:00 -> Story + Reels do post das 9h
+    - cron: "0 22 * * *"   # 19:00 -> post no feed
     - cron: "0 6 * * 1"    # segunda 03:00 -> renova o token
   workflow_dispatch:        # botão "Run workflow" para publicar na hora
     inputs:
+      tipo:
+        description: "O que publicar"
+        type: choice
+        options: [feed, story]
+        default: feed
       teste:
         description: "Só testar (não publica)"
         type: boolean
@@ -18,7 +24,7 @@ on:
         default: ""
 
 permissions:
-  contents: write           # para salvar o publicados.json
+  contents: write           # para salvar o publicados.json / stories.json e o vídeo do Reels
 
 concurrency:
   group: instagram
@@ -26,7 +32,9 @@ concurrency:
 
 jobs:
   publicar:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule != '0 6 * * 1'
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.tipo == 'feed') ||
+      github.event.schedule == '0 12 * * *' || github.event.schedule == '0 22 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,11 +48,68 @@ jobs:
           POST_ID: ${{ inputs.post }}
         run: node publicar.js ${{ inputs.teste && '--teste' || '' }} ${POST_ID:+--id "$POST_ID"}
       - name: Salvar histórico
+        if: always()
         run: |
           git config user.name "robo-instagram"
           git config user.email "robo-instagram@users.noreply.github.com"
           git add publicados.json || true
-          git diff --cached --quiet || (git commit -m "Instagram: post publicado" && git push)
+          git diff --cached --quiet || (git commit -m "Instagram: post publicado" && git pull --rebase && git push)
+
+  story:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.tipo == 'story') ||
+      github.event.schedule == '0 15 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Escolher o post do Story
+        id: qual
+        env:
+          POST_ID: ${{ inputs.post }}
+        run: echo "id=${POST_ID:-$(node publicar.js --qual-story)}" >> "$GITHUB_OUTPUT"
+      - name: Montar o vídeo do Reels (imagem vertical com zoom suave, 8s)
+        if: steps.qual.outputs.id != ''
+        env:
+          ID: ${{ steps.qual.outputs.id }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          ffmpeg -hide_banner -loglevel error -y \
+            -loop 1 -framerate 30 -i "posts/stories/$ID.jpg" \
+            -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=44100 \
+            -filter_complex "[0:v]scale=2160:3840,zoompan=z='1+0.0003*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p[v]" \
+            -map "[v]" -map 1:a -t 8 -c:v libx264 -preset veryfast -crf 22 -profile:v high -level 4.1 \
+            -c:a aac -b:a 96k -ar 44100 -movflags +faststart "/tmp/$ID.mp4"
+          ls -la "/tmp/$ID.mp4"
+      - name: Enviar o vídeo para o ramo "midia" (fica só o vídeo do dia)
+        if: steps.qual.outputs.id != ''
+        env:
+          ID: ${{ steps.qual.outputs.id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/midia && cd /tmp/midia && git init -q -b midia
+          cp "/tmp/$ID.mp4" . && git add .
+          git -c user.name=robo-instagram -c user.email=robo-instagram@users.noreply.github.com commit -qm "Vídeo do Reels: $ID"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" midia
+          URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/midia/$ID.mp4"
+          for i in $(seq 1 12); do curl -sfI "$URL" >/dev/null && break; sleep 5; done
+          echo "VIDEO_URL=$URL" >> "$GITHUB_ENV"
+      - name: Publicar Story + Reels
+        if: steps.qual.outputs.id != ''
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          POST_ID: ${{ steps.qual.outputs.id }}
+        run: node publicar.js --story ${{ inputs.teste && '--teste' || '' }} --id "$POST_ID"
+      - name: Salvar histórico
+        if: always() && steps.qual.outputs.id != ''
+        run: |
+          git config user.name "robo-instagram"
+          git config user.email "robo-instagram@users.noreply.github.com"
+          git add stories.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Instagram: Story/Reels publicado" && git pull --rebase && git push)
 
   renovar-token:
     if: github.event.schedule == '0 6 * * 1'

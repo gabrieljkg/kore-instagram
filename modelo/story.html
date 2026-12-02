@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Story Instagram Kore PDV</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  /* Formato vertical 9:16 (Story e Reels). O topo e o rodapé (~250px) ficam por baixo
+     dos botões do Instagram, então o que importa fica no meio. */
+  body { width: 1080px; height: 1920px; position: relative; }
+  .topo { position: absolute; top: 140px; left: 70px; right: 70px; display: flex; align-items: center; justify-content: space-between; }
+  .aviso { font-size: 26px; font-weight: 800; letter-spacing: 3px; color: #5FE3A1; text-transform: uppercase;
+           background: rgba(25,163,95,.16); border: 1px solid rgba(95,227,161,.45); border-radius: 999px; padding: 12px 24px; }
+  .post { position: absolute; top: 275px; left: 70px; width: 940px; height: 1175px; border-radius: 28px; overflow: hidden;
+          box-shadow: 0 40px 90px rgba(0,0,0,.6), 0 0 0 3px rgba(255,255,255,.10); }
+  .post img { width: 100%; height: 100%; display: block; }
+  .chamada { position: absolute; top: 1480px; left: 70px; right: 70px; text-align: center; }
+  .chamada .botao { display: block; font-size: 44px; padding: 30px 20px; border-radius: 22px; }
+  .chamada .num { margin-top: 18px; font-size: 34px; font-weight: 700; color: var(--cinza); }
+  .chamada .num b { color: #fff; }
+</style></head>
+<body>
+<div class="fundo"></div>
+<div class="topo">
+  <div class="marca"><div class="logo"><b>K</b><i></i></div><div class="nome">KORE PDV<small>SISTEMA PARA COMÉRCIO</small></div></div>
+  <div class="aviso" id="aviso">Dica do dia</div>
+</div>
+<div class="post"><img id="img" alt=""></div>
+<div class="chamada">
+  <span class="botao">CHAME NO WHATSAPP</span>
+  <div class="num"><b>(34) 99861-6893</b> · @kore_automacao</div>
+</div>
+<script>
+  // Recebe {img, aviso} pelo endereço (#...) — quem monta é o gerar-artes.js
+  const s = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+  document.getElementById('img').src = '../posts/' + s.img;
+  if (s.aviso) document.getElementById('aviso').textContent = s.aviso;
+</script>
+</body></html>
