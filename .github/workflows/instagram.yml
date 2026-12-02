@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write           # para salvar o publicados.json / stories.json e o vídeo do Reels
+  issues: write             # para abrir o aviso "posts acabando" (o GitHub manda e-mail)
 
 concurrency:
   group: instagram
@@ -54,6 +55,26 @@ jobs:
           git config user.email "robo-instagram@users.noreply.github.com"
           git add publicados.json || true
           git diff --cached --quiet || (git commit -m "Instagram: post publicado" && git pull --rebase && git push)
+      - name: Avisar se os posts estão acabando
+        if: success() && !inputs.teste
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RESTAM=$(node -e 'const c=require("./conteudo.json"),p=require("./publicados.json");const f=new Set(p.map(x=>x.id));console.log(c.posts.filter(x=>!f.has(x.id)).length)')
+          ABERTO=$(gh issue list --state open --label posts-acabando --json number -q '.[0].number' 2>/dev/null || true)
+          echo "Posts novos restantes na fila: $RESTAM"
+          if [ "$RESTAM" -le 6 ] && [ -z "$ABERTO" ]; then
+            gh label create posts-acabando --color F2A900 --description "Fila do Instagram acabando" 2>/dev/null || true
+            gh issue create --label posts-acabando \
+              --title "⚠️ Posts do Instagram acabando — restam $RESTAM" \
+              --body "@gabrieljkg restam **$RESTAM posts novos** na fila (2 por dia). Quando acabarem, o robô começa a repetir os antigos.
+
+          **O que fazer:** abra o Claude na pasta \`Marketing/Instagram\` e peça: *gere o próximo lote de posts do Instagram*.
+
+          Este aviso fecha sozinho quando os posts novos entrarem na fila."
+          elif [ "$RESTAM" -gt 6 ] && [ -n "$ABERTO" ]; then
+            gh issue close "$ABERTO" --comment "Posts novos na fila ($RESTAM). Aviso encerrado automaticamente."
+          fi
 
   story:
     if: >-
