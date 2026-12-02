@@ -37,7 +37,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USERNAME: ${{ vars.IG_USERNAME }}
-        run: node publicar.js ${{ inputs.teste && '--teste' || '' }} ${{ inputs.post && format('--id {0}', inputs.post) || '' }}
+          POST_ID: ${{ inputs.post }}
+        run: node publicar.js ${{ inputs.teste && '--teste' || '' }} ${POST_ID:+--id "$POST_ID"}
       - name: Salvar histórico
         run: |
           git config user.name "robo-instagram"
