@@ -20,6 +20,9 @@
 //
 // Carrossel: no conteudo.json, dê ao post  "imagens": ["05-a", "05-b", ...]  (2 a 10 arquivos
 // da pasta posts/, com ou sem .jpg). Sem "imagens", publica a imagem única posts/<id>.jpg.
+//
+// Vídeo pronto (Reels): fica em conteudo.json -> "videos" (posts/videos/<id>.mp4 e <id>.jpg de capa).
+// Só sai quando chamado com --id; não entra na fila nem se repete.
 const fs = require('fs');
 const path = require('path');
 
@@ -166,6 +169,7 @@ const lerJson = (arq, padrao) => (fs.existsSync(arq) ? JSON.parse(fs.readFileSyn
 
 // Story do dia = o post do feed publicado por último (o das 9h), se ainda não teve Story.
 function escolherStory(conteudo, publicados, stories) {
+  publicados = publicados.filter(x => !(conteudo.videos || []).some(v => v.id === x.id)); // vídeos não viram Story
   const id = ID_FORCADO || (publicados.length ? publicados[publicados.length - 1].id : null);
   if (!id) return null;
   const post = conteudo.posts.find(p => p.id === id);
@@ -223,6 +227,29 @@ async function publicarStory(conteudo, publicados) {
   if (registro.erroReels) process.exitCode = 1;
 }
 
+async function publicarVideo(video, publicados) {
+  if (!TESTE && publicados.some(x => x.id === video.id)) falhar(`o vídeo ${video.id} já foi publicado.`);
+  const mp4 = `${baseImg}/videos/${video.id}.mp4`, capa = `${baseImg}/videos/${video.id}.jpg`;
+  for (const u of [mp4, capa]) {
+    const head = await fetch(u, { method: 'HEAD' });
+    if (!head.ok) falhar(`arquivo não encontrado no endereço público: ${u} (HTTP ${head.status})`);
+  }
+  const conta = await descobrirConta();
+  console.log(`Conta: @${conta.username} | Vídeo: ${mp4}`);
+  if (TESTE) { console.log('
+--- MODO TESTE (nada publicado) ---
+' + video.legenda); return; }
+  const { id: container } = await api('POST', `/${conta.id}/media`,
+    { media_type: 'REELS', video_url: mp4, cover_url: capa, caption: video.legenda, share_to_feed: 'true' });
+  await aguardarContainer(container, 60, 5000);
+  const { id: midia } = await api('POST', `/${conta.id}/media_publish`, { creation_id: container });
+  const { permalink } = await api('GET', `/${midia}`, { fields: 'permalink' }).catch(() => ({}));
+  publicados.push({ id: video.id, quando: new Date().toISOString(), midia, link: permalink || null });
+  fs.writeFileSync(ARQ_PUBLICADOS, JSON.stringify(publicados, null, 2) + '
+');
+  console.log(`PUBLICADO: ${permalink || midia}`);
+}
+
 (async () => {
   if (QUAL_STORY) {
     const conteudo = lerJson(path.join(raiz, 'conteudo.json'), { posts: [] });
@@ -238,6 +265,9 @@ async function publicarStory(conteudo, publicados) {
   const publicados = fs.existsSync(ARQ_PUBLICADOS) ? JSON.parse(fs.readFileSync(ARQ_PUBLICADOS, 'utf8')) : [];
 
   if (STORY) return publicarStory(conteudo, publicados);
+
+  const video = ID_FORCADO && (conteudo.videos || []).find(v => v.id === ID_FORCADO);
+  if (video) return publicarVideo(video, publicados);
 
   const post = escolherPost(conteudo, publicados);
   if (!post) { console.log('A fila acabou e repetirQuandoAcabar=false. Nada a publicar.'); return; }
