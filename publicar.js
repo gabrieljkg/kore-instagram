@@ -236,17 +236,14 @@ async function publicarVideo(video, publicados) {
   }
   const conta = await descobrirConta();
   console.log(`Conta: @${conta.username} | Vídeo: ${mp4}`);
-  if (TESTE) { console.log('
---- MODO TESTE (nada publicado) ---
-' + video.legenda); return; }
+  if (TESTE) { console.log('\n--- MODO TESTE (nada publicado) ---\n' + video.legenda); return; }
   const { id: container } = await api('POST', `/${conta.id}/media`,
     { media_type: 'REELS', video_url: mp4, cover_url: capa, caption: video.legenda, share_to_feed: 'true' });
   await aguardarContainer(container, 60, 5000);
   const { id: midia } = await api('POST', `/${conta.id}/media_publish`, { creation_id: container });
   const { permalink } = await api('GET', `/${midia}`, { fields: 'permalink' }).catch(() => ({}));
   publicados.push({ id: video.id, quando: new Date().toISOString(), midia, link: permalink || null });
-  fs.writeFileSync(ARQ_PUBLICADOS, JSON.stringify(publicados, null, 2) + '
-');
+  fs.writeFileSync(ARQ_PUBLICADOS, JSON.stringify(publicados, null, 2) + '\n');
   console.log(`PUBLICADO: ${permalink || midia}`);
 }
 
