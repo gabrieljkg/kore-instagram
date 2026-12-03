@@ -2,10 +2,9 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    # Horário do GitHub é UTC. Brasília/Tocantins = UTC-3.
-    - cron: "0 12 * * *"   # 09:00 -> post no feed
-    - cron: "0 15 * * *"   # 12:00 -> Story + Reels do post das 9h
-    - cron: "0 22 * * *"   # 19:00 -> post no feed
+    # Os horários de publicação (9h feed, 12h Story+Reels, 19h feed) são disparados
+    # pelo cron-job.org via API (workflow_dispatch), porque o agendamento do GitHub
+    # não estava rodando. Aqui fica só a renovação do token (horário UTC).
     - cron: "0 6 * * 1"    # segunda 03:00 -> renova o token
   workflow_dispatch:        # botão "Run workflow" para publicar na hora
     inputs:
@@ -34,8 +33,7 @@ concurrency:
 jobs:
   publicar:
     if: >-
-      (github.event_name == 'workflow_dispatch' && inputs.tipo == 'feed') ||
-      github.event.schedule == '0 12 * * *' || github.event.schedule == '0 22 * * *'
+      github.event_name == 'workflow_dispatch' && inputs.tipo == 'feed'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -78,8 +76,7 @@ jobs:
 
   story:
     if: >-
-      (github.event_name == 'workflow_dispatch' && inputs.tipo == 'story') ||
-      github.event.schedule == '0 15 * * *'
+      github.event_name == 'workflow_dispatch' && inputs.tipo == 'story'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
