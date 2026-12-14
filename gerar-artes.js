@@ -28,6 +28,7 @@ function print(urlBase, dados, saida, largura, altura) {
   execFileSync(CHROME, [
     '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
     '--allow-file-access-from-files', '--virtual-time-budget=2000',
+    '--run-all-compositor-stages-before-draw',   // sem isso o Chrome às vezes corta o rodapé da imagem
     `--window-size=${largura},${altura}`, `--screenshot=${saida}`, urlBase + '#' + encodeURIComponent(JSON.stringify(dados)),
   ], { stdio: 'ignore' });
   console.log('ok', path.relative(raiz, saida));

@@ -138,13 +138,16 @@ function escolherPost(conteudo, publicados) {
     if (!p) falhar(`post "${ID_FORCADO}" não existe no conteudo.json`);
     return p;
   }
+  // Post de data (Natal, Ano Novo...) tem "ate": "AAAA-MM-DD": depois desse dia não sai mais, nem na repetição.
+  const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+  const validos = conteudo.posts.filter(p => !p.ate || hoje <= p.ate);
   const jaFoi = new Set(publicados.map(x => x.id));
-  const novo = conteudo.posts.find(p => !jaFoi.has(p.id));
+  const novo = validos.find(p => !jaFoi.has(p.id));
   if (novo) return novo;
   if (!conteudo.repetirQuandoAcabar) return null;
   // Todos já foram: repete o que foi publicado há mais tempo.
   const ultimaVez = id => Math.max(...publicados.filter(x => x.id === id).map(x => Date.parse(x.quando)));
-  return [...conteudo.posts].sort((a, b) => ultimaVez(a.id) - ultimaVez(b.id))[0];
+  return validos.sort((a, b) => ultimaVez(a.id) - ultimaVez(b.id))[0];
 }
 
 function imagensDoPost(post) {
