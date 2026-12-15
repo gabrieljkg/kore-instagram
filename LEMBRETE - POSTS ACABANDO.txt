@@ -1,12 +1,12 @@
 =====================================================================
-  ⚠ LEMBRETE — OS POSTS DO INSTAGRAM ACABAM EM 01/01/2027
+  ⚠ LEMBRETE — OS POSTS DO INSTAGRAM ACABAM EM 31/01/2027
 =====================================================================
 
-A fila atual tem 60 posts (2 por dia, 9h e 19h + Story/Reels às 12h).
-O último post novo sai em 01/01/2027 às 9h.
+A fila atual tem 120 posts (lote de janeiro: 61 a 120) (2 por dia, 9h e 19h + Story/Reels às 12h).
+O último post novo sai em 31/01/2027 às 9h.
 Depois disso o robô NÃO para, mas começa a REPETIR os posts antigos.
 
-O QUE FAZER (de preferência até 30/12):
+O QUE FAZER (de preferência até 28/01/2027):
   Abra o Claude nesta pasta e peça:
     "Claude, gere o próximo lote de posts do Instagram"
   Ele cria as imagens do feed, as versões de Story/Reels e as legendas

@@ -1550,6 +1550,1357 @@
         "tema": "anonovo"
       },
       "legenda": "Ano novo: boa hora para decidir o que não volta mais. ✨\n\n❌ Caderno de vendas\n❌ Diferença no caixa sem explicação\n❌ Estoque de cabeça\n\n✅ Venda com leitor de código de barras\n✅ Caixa conferido todo dia\n✅ Estoque que baixa sozinho a cada venda\n\nComece 2027 testando o Kore PDV por 7 dias grátis.\n👉 Chame no WhatsApp e agende."
+    },
+    {
+      "id": "61-janeiro-arrumar",
+      "ate": "2027-01-31",
+      "story": "Janeiro",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Começo de ano",
+        "titulo": "Janeiro é o mês de <span class=\"destaque\">arrumar a casa</span>.",
+        "sub": "O movimento acalma e sobra tempo para organizar a loja.",
+        "grande": "Mês de <span class=\"amarelo\">organizar</span>",
+        "grandeSub": "Estoque, preços, caixa e cadastro em dia para o ano inteiro.",
+        "grandeTamanho": 100
+      },
+      "legenda": "Passou a correria de fim de ano? Hora de arrumar a casa. 🧹\n\n📦 Conte o estoque\n🏷️ Revise os preços\n💵 Confira como fechou o caixa de dezembro\n🗂️ Atualize o cadastro de produtos\n\nUma loja organizada em janeiro trabalha mais tranquila o ano todo.\n👉 Quer começar 2027 com sistema? Chame no WhatsApp."
+    },
+    {
+      "id": "62-fluxo-de-caixa",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Dinheiro da loja",
+        "titulo": "Fluxo de caixa em <span class=\"destaque\">3 perguntas</span>",
+        "sub": "Responda toda semana e não seja pego de surpresa.",
+        "itens": [
+          [
+            "Quanto entrou?",
+            "vendas em dinheiro, PIX e cartão"
+          ],
+          [
+            "Quanto saiu?",
+            "fornecedores, contas, salários"
+          ],
+          [
+            "Quanto vai sair?",
+            "boletos dos próximos 30 dias"
+          ]
+        ]
+      },
+      "legenda": "Fluxo de caixa parece coisa de empresa grande, mas são só 3 perguntas. 💡\n\n1️⃣ Quanto entrou?\n2️⃣ Quanto saiu?\n3️⃣ Quanto ainda vai sair nos próximos 30 dias?\n\nSe a resposta da 3ª for maior que o dinheiro que você tem, é hora de agir antes do boleto vencer.\n\nNo Kore PDV o que entrou já aparece separado por forma de pagamento.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "63-pessoal-x-loja",
+      "story": "Separe as contas",
+      "arte": {
+        "tipo": "compara",
+        "selo": "Erro comum",
+        "titulo": "Dinheiro da loja não é <span class=\"destaque\">dinheiro de casa</span>.",
+        "sub": "Misturar as contas esconde se a loja dá lucro.",
+        "esquerda": {
+          "titulo": "Misturado",
+          "itens": [
+            "Tira da gaveta para casa",
+            "Paga conta pessoal com a loja",
+            "Não sabe o lucro",
+            "Fim do mês no susto"
+          ]
+        },
+        "direita": {
+          "titulo": "Separado",
+          "itens": [
+            "Conta só da loja",
+            "Retirada registrada",
+            "Lucro de verdade",
+            "Decisão com número"
+          ]
+        }
+      },
+      "legenda": "Você tira dinheiro da gaveta para pagar conta de casa? 🏠💸\n\nÉ o erro mais comum do pequeno comércio. Quando tudo se mistura, fica impossível saber se a loja dá lucro ou se só gira dinheiro.\n\n✅ Tenha uma conta só da loja\n✅ Registre toda retirada\n✅ Pague-se um valor fixo por mês\n\nNo Kore PDV toda sangria fica registrada com valor, hora e operador.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "64-leitor-codigo",
+      "story": "Venda no bipe",
+      "arte": {
+        "tipo": "tela",
+        "tela": "pdv",
+        "selo": "Frente de caixa",
+        "titulo": "Bipou, <span class=\"destaque\">vendeu</span>.",
+        "sub": "Leitor de código de barras, quantidade rápida e troco calculado.",
+        "chips": [
+          "Leitor de código",
+          "Atalhos no teclado",
+          "Troco automático"
+        ]
+      },
+      "legenda": "Fila no caixa espanta cliente. 🛒\n\nNo Kore PDV a venda anda rápido:\n✅ Leitor de código de barras\n✅ Quantidade rápida (12 itens iguais, um bipe só)\n✅ Atalhos no teclado\n✅ Troco calculado na hora\n\n👉 Chame no WhatsApp e veja funcionando."
+    },
+    {
+      "id": "65-enquete-2027",
+      "ate": "2027-01-31",
+      "story": "Responda aqui",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Enquete",
+        "titulo": "O que você quer <span class=\"destaque\">melhorar</span> na loja em 2027?",
+        "sub": "Responda com o número nos comentários.",
+        "itens": [
+          [
+            "Controlar o estoque",
+            "saber o que tem e o que falta"
+          ],
+          [
+            "Fechar o caixa sem diferença",
+            "e saber quem vendeu o quê"
+          ],
+          [
+            "Saber o lucro de verdade",
+            "não só o faturamento"
+          ],
+          [
+            "Vender mais rápido",
+            "e acabar com a fila"
+          ]
+        ]
+      },
+      "legenda": "Enquete do começo do ano! 🗳️\n\nO que você mais quer melhorar na sua loja em 2027?\n1️⃣ Controlar o estoque\n2️⃣ Fechar o caixa sem diferença\n3️⃣ Saber o lucro de verdade\n4️⃣ Vender mais rápido\n\nResponda com o número nos comentários. 👇"
+    },
+    {
+      "id": "66-contagem-estoque",
+      "story": "Arraste no feed",
+      "carrossel": [
+        {
+          "tipo": "grande",
+          "selo": "Passo a passo",
+          "titulo": "Como contar o estoque <span class=\"destaque\">sem parar a loja</span>",
+          "sub": "Salve para fazer neste mês.",
+          "grande": "4 <span class=\"amarelo\">passos</span>",
+          "grandeSub": "Arraste para o lado →"
+        },
+        {
+          "tipo": "lista",
+          "selo": "Passo 1",
+          "titulo": "Divida a loja em <span class=\"destaque\">setores</span>",
+          "sub": "Bebidas, mercearia, limpeza... um setor por dia.",
+          "itens": [
+            [
+              "Comece pelo que vende mais",
+              "é onde a diferença pesa"
+            ],
+            [
+              "Um setor por dia",
+              "a loja continua aberta"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Passo 2",
+          "titulo": "Conte <span class=\"destaque\">antes de abrir</span> ou depois de fechar",
+          "sub": "Com o caixa parado, a contagem não muda no meio.",
+          "itens": [
+            [
+              "Duas pessoas",
+              "uma conta, a outra anota"
+            ],
+            [
+              "Confira as validades",
+              "aproveite que está mexendo"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Passo 3",
+          "titulo": "Compare com o <span class=\"destaque\">sistema</span>",
+          "sub": "Onde a quantidade não bate, conte de novo.",
+          "itens": [
+            [
+              "Diferença pequena",
+              "acerte e siga em frente"
+            ],
+            [
+              "Diferença grande",
+              "investigue: perda, furto ou erro de cadastro"
+            ]
+          ]
+        },
+        {
+          "tipo": "tela",
+          "tela": "menu",
+          "selo": "Passo 4",
+          "titulo": "Ajuste e <span class=\"destaque\">registre</span>",
+          "sub": "No Kore PDV cada ajuste fica no histórico do produto.",
+          "cta": "TESTE GRÁTIS 7 DIAS"
+        }
+      ],
+      "legenda": "Janeiro é o melhor mês para contar o estoque. 📦\n\nSalve este passo a passo:\n1️⃣ Divida a loja em setores (um por dia)\n2️⃣ Conte antes de abrir ou depois de fechar\n3️⃣ Compare com o sistema\n4️⃣ Ajuste e registre\n\nNo Kore PDV cada entrada, venda e ajuste fica no histórico do produto.\n👉 Chame no WhatsApp e teste 7 dias grátis."
+    },
+    {
+      "id": "67-estoque-minimo",
+      "story": "Estoque mínimo",
+      "arte": {
+        "tipo": "tela",
+        "tela": "menu",
+        "selo": "Nunca mais faltar",
+        "titulo": "Defina o <span class=\"destaque\">estoque mínimo</span> de cada produto.",
+        "sub": "Quando chegar nele, o sistema avisa. Você compra antes de faltar.",
+        "chips": [
+          "Aviso de estoque baixo",
+          "Lista de compras",
+          "Menos ruptura"
+        ]
+      },
+      "legenda": "Cliente que procura e não acha vai comprar no vizinho. 😬\n\nNo Kore PDV você define o estoque mínimo de cada produto. Quando ele chega nesse número, o sistema avisa.\n\nA lista de compras sai pronta, sem andar pelas prateleiras.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "68-validade",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Menos perda",
+        "titulo": "O que <span class=\"destaque\">vence primeiro</span>, sai primeiro.",
+        "sub": "3 hábitos que reduzem a perda por validade.",
+        "itens": [
+          [
+            "Produto novo vai para trás",
+            "o mais antigo fica na frente"
+          ],
+          [
+            "Confira as datas toda semana",
+            "principalmente laticínios e frios"
+          ],
+          [
+            "Perto de vencer? Destaque",
+            "uma ponta de gôndola com preço especial"
+          ]
+        ]
+      },
+      "legenda": "Produto vencido é dinheiro jogado no lixo. 🗑️\n\n✅ Produto novo vai para trás, o mais antigo fica na frente\n✅ Confira as datas toda semana\n✅ Perto de vencer? Destaque com preço especial\n\nE o que não teve jeito: registre a perda no sistema, para o estoque e o lucro ficarem certos.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "69-calor-bebidas",
+      "ate": "2027-03-20",
+      "story": "Verão",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Verão",
+        "titulo": "Calor chegou: a <span class=\"destaque\">geladeira</span> está cheia?",
+        "sub": "No verão, faltar bebida gelada é perder venda.",
+        "grande": "Bebida <span class=\"amarelo\">gelada</span>",
+        "grandeSub": "Veja no relatório quais bebidas mais saem e reforce a compra delas.",
+        "grandeTamanho": 110
+      },
+      "legenda": "O calor está aí e a bebida gelada é campeã de vendas. 🧊🥤\n\n✅ Veja quais bebidas mais vendem\n✅ Reforce a compra antes do fim de semana\n✅ Deixe a geladeira sempre abastecida\n\nNo Kore PDV o relatório de mais vendidos mostra o que não pode faltar.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "70-custo-pelo-xml",
+      "story": "Custo certo",
+      "arte": {
+        "tipo": "tela",
+        "tela": "entrada_xml",
+        "selo": "Entrada de notas",
+        "titulo": "Custo <span class=\"destaque\">atualizado</span> a cada nota.",
+        "sub": "A nota do fornecedor entra pelo XML com quantidade e custo.",
+        "chips": [
+          "Sem digitar",
+          "Custo real",
+          "Margem certa"
+        ]
+      },
+      "legenda": "O fornecedor aumentou o preço e você nem percebeu? 📈\n\nNo Kore PDV a nota entra pelo XML: quantidade e custo chegam certinhos, sem digitar item por item.\n\nCom o custo atualizado, o lucro e a margem que o sistema mostra são de verdade.\n👉 Chame no WhatsApp e veja funcionando."
+    },
+    {
+      "id": "71-preco-de-venda",
+      "story": "Salve este post",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Formação de preço",
+        "titulo": "Preço de venda <span class=\"destaque\">não é chute</span>.",
+        "sub": "O que precisa estar dentro do preço:",
+        "itens": [
+          [
+            "Custo do produto",
+            "com frete e impostos da nota"
+          ],
+          [
+            "Despesas da loja",
+            "aluguel, luz, salários, taxas"
+          ],
+          [
+            "O seu lucro",
+            "o que sobra de verdade"
+          ]
+        ]
+      },
+      "legenda": "Você coloca o preço olhando o vizinho? 🤔\n\nO preço de venda precisa cobrir:\n1️⃣ O custo do produto (com frete e impostos)\n2️⃣ A parte das despesas da loja\n3️⃣ O seu lucro\n\nSe faltar um desses, você vende muito e não sobra nada.\n\nNo Kore PDV você vê o custo, o preço e a margem de cada produto.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "72-tempo-fechamento",
+      "story": "Conte aqui",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Pergunta rápida",
+        "titulo": "Quanto tempo você leva para <span class=\"destaque\">fechar o caixa</span>?",
+        "sub": "Responda nos comentários.",
+        "grande": "5 min ou <span class=\"amarelo\">1 hora</span>?",
+        "grandeSub": "Com sistema, o valor esperado já vem calculado. É só contar e conferir.",
+        "grandeTamanho": 104
+      },
+      "legenda": "Pergunta rápida: quanto tempo você leva para fechar o caixa? ⏱️\n\n⚡ Menos de 10 minutos\n🕐 Uns 30 minutos\n😩 Mais de 1 hora\n\nNo Kore PDV o fechamento já mostra o valor esperado por forma de pagamento. É só contar a gaveta e conferir.\n\nConte nos comentários. 👇"
+    },
+    {
+      "id": "73-login-operador",
+      "story": "Cada um com a sua senha",
+      "arte": {
+        "tipo": "tela",
+        "tela": "login",
+        "selo": "Segurança",
+        "titulo": "Cada operador com a <span class=\"destaque\">sua senha</span>.",
+        "sub": "Toda venda, sangria e fechamento fica com o nome de quem fez.",
+        "chips": [
+          "Login por operador",
+          "Gerente e operador",
+          "Tudo registrado"
+        ]
+      },
+      "legenda": "Quem fez aquela venda? Quem tirou aquele dinheiro? 🤷\n\nNo Kore PDV cada operador entra com a própria senha. Vendas, sangrias e fechamentos ficam com o nome de quem fez.\n\nDica: senha não se empresta. Cada um com a sua.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "74-pro-labore",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Dono também recebe",
+        "titulo": "Pague-se um <span class=\"destaque\">salário fixo</span>.",
+        "sub": "É o pró-labore: o valor que o dono tira por mês.",
+        "grande": "Pró-<span class=\"amarelo\">labore</span>",
+        "grandeSub": "Valor fixo, dia certo. O resto fica na loja para crescer.",
+        "grandeTamanho": 120
+      },
+      "legenda": "Você tira da loja quando precisa ou tem um valor fixo? 💼\n\nO pró-labore é o “salário” do dono:\n✅ Um valor fixo por mês\n✅ Num dia certo\n✅ O resto fica na loja para repor estoque e crescer\n\nAssim dá para saber se a loja se paga, e quanto ela lucra de verdade.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "75-cadastro-cnpj",
+      "story": "Cadastro rápido",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Clientes e fornecedores",
+        "titulo": "Digite o CNPJ. <span class=\"destaque\">O resto vem sozinho</span>.",
+        "sub": "Nome, endereço e dados buscados na Receita.",
+        "grande": "CNPJ <span class=\"amarelo\">→</span> cadastro",
+        "grandeSub": "Para emitir NF-e e cadastrar fornecedores sem erro de digitação.",
+        "grandeTamanho": 104
+      },
+      "legenda": "Cadastrar cliente e fornecedor não precisa ser demorado. ⌨️\n\nNo Kore PDV você digita o CNPJ e o sistema busca na Receita:\n✅ Razão social\n✅ Endereço\n✅ Dados para a NF-e\n\nMenos digitação, menos erro na nota.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "76-comprar-certo",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Compras",
+        "titulo": "Compre pelo que <span class=\"destaque\">vende</span>, não pelo que acha.",
+        "sub": "Antes de fazer o pedido ao fornecedor:",
+        "itens": [
+          [
+            "Veja o que mais vendeu",
+            "no último mês"
+          ],
+          [
+            "Confira o estoque atual",
+            "o que ainda tem na prateleira"
+          ],
+          [
+            "Corte o que está parado",
+            "dinheiro parado não paga boleto"
+          ]
+        ]
+      },
+      "legenda": "O vendedor passou e você comprou “por garantia”? 📋\n\nAntes do pedido:\n1️⃣ Veja o que mais vendeu no último mês\n2️⃣ Confira o que ainda tem no estoque\n3️⃣ Corte o que está parado\n\nCompra certa = menos dinheiro preso na prateleira.\n\nNo Kore PDV o relatório de mais vendidos e o estoque estão a um clique.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "77-teste-gratis",
+      "story": "Teste grátis",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Sem compromisso",
+        "titulo": "Comece 2027 testando o <span class=\"destaque\">Kore PDV</span>.",
+        "sub": "Na sua loja, com os seus produtos.",
+        "grande": "7 dias <span class=\"amarelo\">grátis</span>",
+        "grandeSub": "A gente instala, explica e você decide depois."
+      },
+      "legenda": "Que tal começar o ano com o caixa organizado? 🚀\n\nTeste o Kore PDV por 7 dias grátis:\n✅ Na sua loja\n✅ Com os seus produtos\n✅ Com a nossa ajuda para instalar\n\nNão gostou? Não paga nada.\n👉 Chame no WhatsApp e agende."
+    },
+    {
+      "id": "78-fila-no-caixa",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Atendimento",
+        "titulo": "3 jeitos de <span class=\"destaque\">acabar com a fila</span>.",
+        "sub": "Cliente com pressa não volta para fila lenta.",
+        "itens": [
+          [
+            "Leitor de código de barras",
+            "nada de procurar preço"
+          ],
+          [
+            "Troco calculado",
+            "sem conta de cabeça"
+          ],
+          [
+            "Mais de um caixa no pico",
+            "todos no mesmo estoque"
+          ]
+        ]
+      },
+      "legenda": "Fila grande no caixa = cliente que desiste. 🚶‍♂️\n\n✅ Leitor de código de barras\n✅ Troco calculado pelo sistema\n✅ Mais de um caixa nos horários de pico\n\nNo Kore PDV você pode ter vários caixas na mesma loja, todos baixando o mesmo estoque.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "79-atualizacao-automatica",
+      "story": "Sempre atualizado",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Sem dor de cabeça",
+        "titulo": "O sistema <span class=\"destaque\">se atualiza sozinho</span>.",
+        "sub": "Melhoria nova chega em todos os caixas da loja.",
+        "grande": "Atualização <span class=\"amarelo\">automática</span>",
+        "grandeSub": "Sem reinstalar, sem técnico, sem parar a loja.",
+        "grandeTamanho": 92
+      },
+      "legenda": "Sistema parado no tempo? Aqui não. 🔄\n\nQuando sai uma versão nova do Kore PDV, os caixas da loja se atualizam sozinhos ao abrir o sistema.\n\nSem reinstalar e sem precisar chamar técnico.\n👉 Chame no WhatsApp e conheça."
+    },
+    {
+      "id": "80-volta-as-aulas",
+      "ate": "2027-02-28",
+      "story": "Volta às aulas",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Fim de janeiro",
+        "titulo": "Volta às aulas: o <span class=\"destaque\">movimento muda</span>.",
+        "sub": "Prepare a loja para a nova rotina dos clientes.",
+        "itens": [
+          [
+            "Lanche e bebida para levar",
+            "deixe perto do caixa"
+          ],
+          [
+            "Horário de entrada e saída",
+            "reforce o caixa nesses picos"
+          ],
+          [
+            "Material e itens de mochila",
+            "se vende, abasteça antes"
+          ]
+        ]
+      },
+      "legenda": "As aulas estão voltando e a rotina dos clientes muda junto. 🎒\n\n✅ Lanches e bebidas para levar perto do caixa\n✅ Caixa reforçado no horário de entrada e saída\n✅ Estoque abastecido antes da procura\n\nO relatório de vendas mostra o que mais saiu na mesma época do ano passado.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "81-notas-do-cnpj",
+      "story": "Notas na SEFAZ",
+      "arte": {
+        "tipo": "tela",
+        "tela": "entrada_xml",
+        "selo": "Notas de compra",
+        "titulo": "Saiba quais notas foram <span class=\"destaque\">emitidas no seu CNPJ</span>.",
+        "sub": "O sistema busca na SEFAZ as notas dos seus fornecedores.",
+        "chips": [
+          "Nada se perde",
+          "Entrada pelo XML",
+          "Estoque certo"
+        ]
+      },
+      "legenda": "Mercadoria chegou e a nota sumiu? 📄\n\nO Kore PDV busca na SEFAZ as notas emitidas contra o seu CNPJ. Você vê o que foi comprado e dá entrada no estoque pelo XML, sem digitar.\n\n👉 Chame no WhatsApp e veja funcionando."
+    },
+    {
+      "id": "82-promocao-com-lucro",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Promoção",
+        "titulo": "Promoção que <span class=\"destaque\">dá lucro</span>.",
+        "sub": "Antes de baixar o preço, responda:",
+        "itens": [
+          [
+            "Qual a margem do produto?",
+            "desconto não pode passar dela"
+          ],
+          [
+            "Por que fazer a promoção?",
+            "girar estoque, atrair cliente..."
+          ],
+          [
+            "Quanto precisa vender a mais?",
+            "para compensar o desconto"
+          ]
+        ]
+      },
+      "legenda": "Fez promoção, vendeu muito e não sobrou nada? 🏷️\n\nAntes de baixar o preço:\n1️⃣ Veja a margem do produto\n2️⃣ Defina o objetivo (girar estoque, atrair cliente)\n3️⃣ Calcule quanto precisa vender a mais\n\nNo Kore PDV a margem de cada produto está na tela.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "83-planilha-x-sistema",
+      "story": "Planilha ou sistema?",
+      "arte": {
+        "tipo": "compara",
+        "selo": "Comparativo",
+        "titulo": "Planilha ajuda. <span class=\"destaque\">Sistema resolve</span>.",
+        "sub": "A diferença está no que acontece sozinho.",
+        "esquerda": {
+          "titulo": "Planilha",
+          "itens": [
+            "Digita cada venda",
+            "Estoque à mão",
+            "Uma pessoa por vez",
+            "Arquivo que some"
+          ]
+        },
+        "direita": {
+          "titulo": "Kore PDV",
+          "itens": [
+            "Venda no leitor",
+            "Estoque baixa sozinho",
+            "Vários caixas",
+            "Backup automático"
+          ]
+        }
+      },
+      "legenda": "Controla a loja na planilha? Já é um bom começo. 📊\n\nMas na planilha tudo depende de alguém digitar. No Kore PDV:\n✅ A venda entra pelo leitor de código\n✅ O estoque baixa sozinho\n✅ Vários caixas trabalham juntos\n✅ O backup é automático\n\nE se gostar de planilha, exporte os relatórios para o Excel.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "84-pix-hoje",
+      "story": "Por forma de pagamento",
+      "arte": {
+        "tipo": "tela",
+        "tela": "financeiro",
+        "selo": "Relatórios",
+        "titulo": "Quanto entrou em <span class=\"destaque\">PIX</span> hoje?",
+        "sub": "Dinheiro, PIX, débito e crédito separados, por dia e por operador.",
+        "chips": [
+          "Por forma de pagamento",
+          "Por dia",
+          "Por operador"
+        ]
+      },
+      "legenda": "Na hora de conferir o extrato, você sabe quanto deveria ter entrado? 💳\n\nNo Kore PDV o relatório separa as vendas por forma de pagamento:\n💵 Dinheiro\n📲 PIX\n💳 Débito e crédito\n\nPor dia e por operador. Fica fácil conferir com o banco e a maquininha.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "85-primeira-semana",
+      "story": "Arraste no feed",
+      "carrossel": [
+        {
+          "tipo": "grande",
+          "selo": "Como funciona",
+          "titulo": "A sua <span class=\"destaque\">primeira semana</span> com o Kore PDV",
+          "sub": "Do primeiro contato ao caixa vendendo.",
+          "grande": "7 <span class=\"amarelo\">dias</span>",
+          "grandeSub": "Arraste para o lado →"
+        },
+        {
+          "tipo": "lista",
+          "selo": "Dias 1 e 2",
+          "titulo": "Instalação e <span class=\"destaque\">cadastro</span>",
+          "sub": "A gente instala e ajuda a colocar os produtos.",
+          "itens": [
+            [
+              "Instalação no seu computador",
+              "servidor e caixas da loja"
+            ],
+            [
+              "Produtos no sistema",
+              "as notas de compra ajudam no cadastro"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Dias 3 e 4",
+          "titulo": "Equipe <span class=\"destaque\">treinada</span>",
+          "sub": "Cada um com o seu login.",
+          "itens": [
+            [
+              "Operadores e gerente",
+              "cada perfil com o seu acesso"
+            ],
+            [
+              "Venda, sangria e fechamento",
+              "na prática, no caixa"
+            ]
+          ]
+        },
+        {
+          "tipo": "tela",
+          "tela": "pdv",
+          "selo": "Dias 5 a 7",
+          "titulo": "Loja <span class=\"destaque\">vendendo</span> com sistema",
+          "sub": "Você usa no dia a dia e decide se fica.",
+          "cta": "TESTE GRÁTIS 7 DIAS"
+        }
+      ],
+      "legenda": "Como é começar a usar o Kore PDV? 🤝\n\n📅 Dias 1 e 2: instalação e cadastro dos produtos\n📅 Dias 3 e 4: equipe treinada, cada um com o seu login\n📅 Dias 5 a 7: loja vendendo com sistema\n\nTudo isso no teste grátis, com a nossa ajuda.\n👉 Chame no WhatsApp e agende o seu."
+    },
+    {
+      "id": "86-diferenca-estoque",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Estoque não bate?",
+        "titulo": "3 causas da <span class=\"destaque\">diferença no estoque</span>.",
+        "sub": "Antes de desconfiar de alguém, confira:",
+        "itens": [
+          [
+            "Venda no produto errado",
+            "passou um código no lugar de outro"
+          ],
+          [
+            "Perda sem registro",
+            "quebrou, venceu e foi para o lixo"
+          ],
+          [
+            "Entrada digitada errada",
+            "quantidade da nota diferente da real"
+          ]
+        ]
+      },
+      "legenda": "O sistema diz 20 e a prateleira tem 14? 🔍\n\nAs causas mais comuns:\n1️⃣ Venda passada no produto errado\n2️⃣ Perda (quebra, validade) sem registro\n3️⃣ Entrada com quantidade errada\n\nNo Kore PDV a entrada vem pelo XML, a venda pelo leitor e a perda é registrada. O histórico do produto mostra onde a diferença começou.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "87-relatorio-nfe",
+      "story": "NF-e do mês",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Parte fiscal",
+        "titulo": "Todas as NF-e do mês em <span class=\"destaque\">um relatório</span>.",
+        "sub": "Com XML e DANFE de cada nota.",
+        "grande": "Relatório de <span class=\"amarelo\">NF-e</span>",
+        "grandeSub": "Imprima o relatório ou salve os arquivos do período.",
+        "grandeTamanho": 104
+      },
+      "legenda": "Emite NF-e na loja? 🧾\n\nNo Kore PDV o relatório de notas emitidas mostra todas as NF-e do período, com:\n✅ XML de cada nota\n✅ DANFE para imprimir\n✅ Opção de salvar os arquivos do mês\n\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "88-horario-de-pico",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Observe a sua loja",
+        "titulo": "Qual é o seu <span class=\"destaque\">horário de pico</span>?",
+        "sub": "Saber quando o cliente vem muda tudo.",
+        "grande": "Pico = <span class=\"amarelo\">equipe</span>",
+        "grandeSub": "Mais gente no caixa, produto reposto e troco reforçado antes do movimento.",
+        "grandeTamanho": 116
+      },
+      "legenda": "Você sabe em que horário a sua loja mais vende? ⏰\n\nCom essa resposta você:\n✅ Coloca mais gente no caixa na hora certa\n✅ Repõe a prateleira antes do movimento\n✅ Reforça o troco antes de faltar\n\nE nos horários calmos, aproveita para organizar e receber fornecedor.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "89-custo-sem-controle",
+      "story": "Pense nisso",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Pense nisso",
+        "titulo": "Sistema é caro? Quanto custa <span class=\"destaque\">não ter controle</span>?",
+        "sub": "Diferença no caixa, produto vencido, compra errada...",
+        "grande": "R$ 20 <span class=\"amarelo\">por dia</span>",
+        "grandeSub": "de diferença no caixa são R$ 600 no mês. Controle se paga.",
+        "grandeTamanho": 120
+      },
+      "legenda": "“Sistema é caro.” Será? 🤔\n\nUma diferença de R$ 20 por dia no caixa vira R$ 600 no mês.\nSome produto vencido, compra errada e estoque que some...\n\nO controle costuma sair mais barato que a falta dele.\n\nTeste o Kore PDV 7 dias grátis e veja na prática.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "90-etiqueta-balanca",
+      "story": "Açougue e padaria",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Açougue, padaria, frios",
+        "titulo": "Etiqueta da balança direto <span class=\"destaque\">no caixa</span>.",
+        "sub": "O operador só passa o leitor.",
+        "itens": [
+          [
+            "Pesou e etiquetou",
+            "na balança do balcão"
+          ],
+          [
+            "Bipou no caixa",
+            "o sistema lê o peso ou o preço"
+          ],
+          [
+            "Estoque baixa certinho",
+            "em quilo, com 3 casas"
+          ]
+        ]
+      },
+      "legenda": "Tem balcão de açougue, padaria ou frios? 🥩🥖\n\nCom a balança etiquetadora:\n1️⃣ Pesa e etiqueta no balcão\n2️⃣ O caixa passa o leitor na etiqueta\n3️⃣ O Kore PDV lê o peso ou o preço e baixa o estoque em quilo\n\nSem digitar peso no caixa.\n👉 Chame no WhatsApp e veja funcionando."
+    },
+    {
+      "id": "91-prateleira",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Vitrine e gôndola",
+        "titulo": "Organize a prateleira pelo que <span class=\"destaque\">vende</span>.",
+        "sub": "Lugar bom é para produto que dá resultado.",
+        "itens": [
+          [
+            "Altura dos olhos",
+            "para o que dá mais lucro"
+          ],
+          [
+            "Fundo da loja",
+            "para o que todo mundo procura"
+          ],
+          [
+            "Perto do caixa",
+            "para compra por impulso"
+          ]
+        ]
+      },
+      "legenda": "A posição do produto na loja muda as vendas. 🛍️\n\n👀 Altura dos olhos: o que dá mais lucro\n🚶 Fundo da loja: o que todo mundo procura (o cliente passa pelos outros)\n🍬 Perto do caixa: compra por impulso\n\nUse o relatório de mais vendidos e de margem para decidir.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "92-enquete-leitor",
+      "story": "Responda aqui",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Enquete",
+        "titulo": "Na sua loja tem <span class=\"destaque\">leitor de código de barras</span>?",
+        "sub": "Responda nos comentários.",
+        "grande": "<span class=\"amarelo\">Sim</span> ou não?",
+        "grandeSub": "Se ainda digita o preço no caixa, a gente te ajuda a mudar isso.",
+        "grandeTamanho": 130
+      },
+      "legenda": "Enquete rápida! 🔎\n\nNo caixa da sua loja tem leitor de código de barras?\n\n✅ Sim, todo produto passa no leitor\n🤏 Só em alguns produtos\n❌ Não, digito o preço\n\nResponda nos comentários. 👇\nSe ainda digita, chame no WhatsApp e veja a diferença."
+    },
+    {
+      "id": "93-backup-pc-queimou",
+      "story": "Backup",
+      "arte": {
+        "tipo": "grande",
+        "selo": "E se acontecer?",
+        "titulo": "O computador <span class=\"destaque\">queimou</span>. E agora?",
+        "sub": "Com backup, você restaura e volta a vender.",
+        "grande": "Backup <span class=\"amarelo\">todo dia</span>",
+        "grandeSub": "Automático, com opção de cópia em outra pasta ou pen drive.",
+        "grandeTamanho": 110
+      },
+      "legenda": "Computador queimou, HD estragou, raio na rede... ⚡💻\n\nSem backup, vão junto as vendas, o estoque e os cadastros.\n\nNo Kore PDV:\n✅ Backup automático uma vez por dia\n✅ Cópia extra em outra pasta (pen drive ou nuvem)\n✅ Restauração pelo próprio sistema\n\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "94-diferenca-caixa",
+      "story": "Caixa conferido",
+      "arte": {
+        "tipo": "tela",
+        "tela": "caixa",
+        "selo": "Fechamento",
+        "titulo": "Faltou dinheiro? O sistema <span class=\"destaque\">mostra na hora</span>.",
+        "sub": "Valor esperado, valor contado e diferença, por operador.",
+        "chips": [
+          "Valor esperado",
+          "Diferença na hora",
+          "Nome do operador"
+        ]
+      },
+      "legenda": "A gaveta tem R$ 20 a menos do que deveria. E agora? 😟\n\nNo fechamento do Kore PDV você vê:\n✅ Quanto deveria ter, por forma de pagamento\n✅ Quanto foi contado\n✅ A diferença, com o nome do operador\n\nCom sangria e reforço registrados, a conta fecha.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "95-taxa-cartao",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Maquininha",
+        "titulo": "Você sabe quanto paga de <span class=\"destaque\">taxa no cartão</span>?",
+        "sub": "A taxa sai do seu lucro, venda por venda.",
+        "itens": [
+          [
+            "Débito, crédito e parcelado",
+            "cada um tem uma taxa"
+          ],
+          [
+            "Compare as maquininhas",
+            "uma vez por ano, no mínimo"
+          ],
+          [
+            "Inclua a taxa no preço",
+            "ou ela come a sua margem"
+          ]
+        ]
+      },
+      "legenda": "A maquininha cobra uma taxa em cada venda. Você sabe quanto? 💳\n\n✅ Débito, crédito e parcelado têm taxas diferentes\n✅ Compare as maquininhas pelo menos uma vez por ano\n✅ Inclua a taxa na hora de formar o preço\n\nNo Kore PDV você vê quanto vendeu em cada forma de pagamento e calcula o peso das taxas.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "96-cliente-que-volta",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Cliente fiel",
+        "titulo": "Cliente que <span class=\"destaque\">volta</span> vale mais.",
+        "sub": "3 atitudes simples que fazem o cliente voltar.",
+        "itens": [
+          [
+            "Chame pelo nome",
+            "atendimento que lembra da pessoa"
+          ],
+          [
+            "Tenha sempre o que ele compra",
+            "sem falta na prateleira"
+          ],
+          [
+            "Atendimento rápido",
+            "ninguém gosta de esperar"
+          ]
+        ]
+      },
+      "legenda": "Conquistar cliente novo custa mais do que manter o que você já tem. 🤝\n\n✅ Chame pelo nome\n✅ Tenha sempre o que ele procura\n✅ Atenda rápido\n\nO sistema cuida do estoque e da agilidade no caixa. O sorriso é com você. 😉\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "97-contador-todo-mes",
+      "story": "Contador",
+      "arte": {
+        "tipo": "tela",
+        "tela": "contador",
+        "selo": "Todo mês",
+        "titulo": "Os XML do mês para o contador em <span class=\"destaque\">um ZIP</span>.",
+        "sub": "Escolha o período e mande o arquivo. Pronto.",
+        "chips": [
+          "NFC-e e NF-e",
+          "Por período",
+          "Um arquivo só"
+        ]
+      },
+      "legenda": "O contador pediu os XML do mês? 📁\n\nNo Kore PDV você escolhe o período e o sistema junta todos os XML num arquivo ZIP.\n\nÉ só mandar por e-mail ou WhatsApp. Sem procurar nota por nota.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "98-antes-e-depois",
+      "story": "Antes e depois",
+      "arte": {
+        "tipo": "compara",
+        "selo": "Primeiro mês",
+        "titulo": "A loja <span class=\"destaque\">antes e depois</span> do sistema.",
+        "sub": "O que muda já no primeiro mês.",
+        "esquerda": {
+          "titulo": "Antes",
+          "itens": [
+            "Preço de cabeça",
+            "Caixa no caderno",
+            "Falta descoberta tarde",
+            "Lucro no achismo"
+          ]
+        },
+        "direita": {
+          "titulo": "Depois",
+          "itens": [
+            "Preço no leitor",
+            "Caixa conferido",
+            "Aviso de estoque baixo",
+            "Lucro no relatório"
+          ]
+        }
+      },
+      "legenda": "O que muda na loja no primeiro mês com sistema? ✨\n\n❌ Preço de cabeça ➡️ ✅ Preço no leitor\n❌ Caixa no caderno ➡️ ✅ Caixa conferido\n❌ Falta descoberta tarde ➡️ ✅ Aviso de estoque baixo\n❌ Lucro no achismo ➡️ ✅ Lucro no relatório\n\n👉 Chame no WhatsApp e teste 7 dias grátis."
+    },
+    {
+      "id": "99-desconto-com-senha",
+      "story": "Desconto controlado",
+      "arte": {
+        "tipo": "tela",
+        "tela": "autorizacao",
+        "selo": "Gerente fora da loja?",
+        "titulo": "Desconto alto só com <span class=\"destaque\">senha do gerente</span>.",
+        "sub": "O operador não decide sozinho, e tudo fica registrado.",
+        "chips": [
+          "Desconto",
+          "Cancelamento",
+          "Registro com nome"
+        ]
+      },
+      "legenda": "Você não pode estar na loja o tempo todo. 🔐\n\nNo Kore PDV, desconto alto e cancelamento pedem a senha do gerente. E tudo fica registrado: quem pediu, quem autorizou e quando.\n\nMenos prejuízo e menos conversa difícil.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "100-relatorios-semana",
+      "story": "Arraste no feed",
+      "carrossel": [
+        {
+          "tipo": "grande",
+          "selo": "Rotina do dono",
+          "titulo": "4 números para olhar <span class=\"destaque\">toda semana</span>",
+          "sub": "10 minutos que mudam as suas decisões.",
+          "grande": "4 <span class=\"amarelo\">números</span>",
+          "grandeSub": "Arraste para o lado →"
+        },
+        {
+          "tipo": "lista",
+          "selo": "Vendas",
+          "titulo": "Faturamento e <span class=\"destaque\">ticket médio</span>",
+          "sub": "Quanto vendeu e quanto cada cliente gastou em média.",
+          "itens": [
+            [
+              "Faturamento da semana",
+              "compare com a semana anterior"
+            ],
+            [
+              "Ticket médio",
+              "subiu ou caiu?"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Lucro e estoque",
+          "titulo": "Lucro e <span class=\"destaque\">mais vendidos</span>",
+          "sub": "O que dá resultado de verdade.",
+          "itens": [
+            [
+              "Lucro da semana",
+              "não só o faturamento"
+            ],
+            [
+              "Mais vendidos",
+              "esses não podem faltar"
+            ]
+          ]
+        },
+        {
+          "tipo": "tela",
+          "tela": "financeiro",
+          "selo": "No Kore PDV",
+          "titulo": "Tudo isso <span class=\"destaque\">em uma tela</span>.",
+          "sub": "E se quiser, exporte para o Excel.",
+          "cta": "TESTE GRÁTIS 7 DIAS"
+        }
+      ],
+      "legenda": "Salve esta rotina de 10 minutos por semana. 📊\n\n1️⃣ Faturamento da semana\n2️⃣ Ticket médio\n3️⃣ Lucro\n4️⃣ Produtos mais vendidos\n\nNo Kore PDV esses números estão no relatório, sem fazer conta.\n👉 Chame no WhatsApp e teste 7 dias grátis."
+    },
+    {
+      "id": "101-meta-do-dia",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Meta diária",
+        "titulo": "Quanto a loja precisa <span class=\"destaque\">lucrar por dia</span>?",
+        "sub": "Some as despesas do mês e divida pelos dias abertos.",
+        "grande": "R$ 9.000 ÷ 26 =<br><span class=\"amarelo\">R$ 346 por dia</span>",
+        "grandeSub": "de lucro só para pagar as despesas. A meta de verdade vem acima disso.",
+        "grandeTamanho": 96
+      },
+      "legenda": "Você sabe quanto a loja precisa lucrar por dia só para pagar as contas? 🎯\n\nExemplo:\n📌 Despesas do mês: R$ 9.000\n📌 Dias abertos: 26\n📌 R$ 9.000 ÷ 26 = R$ 346 de lucro por dia\n\nIsso é o mínimo. Abaixo disso, a loja está no prejuízo.\n\nNo Kore PDV você acompanha o lucro do dia e do mês.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "102-custo-subiu",
+      "story": "Fique de olho",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Fique de olho",
+        "titulo": "O custo subiu. <span class=\"destaque\">O preço também?</span>",
+        "sub": "Preço antigo com custo novo é lucro que some.",
+        "grande": "Margem <span class=\"amarelo\">apertada</span>",
+        "grandeSub": "Revise o preço sempre que uma nota chegar mais cara.",
+        "grandeTamanho": 116
+      },
+      "legenda": "O fornecedor aumentou, mas a etiqueta continua igual? 📉\n\nCada venda com preço antigo e custo novo diminui o seu lucro, e você só percebe no fim do mês.\n\nNo Kore PDV a nota entra pelo XML com o custo novo e você vê a margem de cada produto.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "103-fiado",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Vende fiado?",
+        "titulo": "Fiado: <span class=\"destaque\">3 regras</span> para não perder dinheiro.",
+        "sub": "Se vai vender fiado, que seja com controle.",
+        "itens": [
+          [
+            "Limite por cliente",
+            "e não passe dele"
+          ],
+          [
+            "Data certa para pagar",
+            "combinada na hora"
+          ],
+          [
+            "Tudo anotado",
+            "com data, valor e assinatura"
+          ]
+        ]
+      },
+      "legenda": "Fiado é tradição em muito comércio, mas também é onde muito dinheiro some. 📒\n\n1️⃣ Defina um limite por cliente\n2️⃣ Combine a data de pagamento\n3️⃣ Anote tudo: data, valor e o que foi levado\n\nE você, vende fiado? Conte nos comentários. 👇"
+    },
+    {
+      "id": "104-nfe-transportadora",
+      "story": "NF-e completa",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Vende para empresa?",
+        "titulo": "NF-e com <span class=\"destaque\">frete e transportadora</span>.",
+        "sub": "Para depósito, distribuidora e quem entrega.",
+        "itens": [
+          [
+            "Dados da transportadora",
+            "busca pelo CNPJ"
+          ],
+          [
+            "Placa e volumes",
+            "peso bruto e líquido"
+          ],
+          [
+            "Valor do frete",
+            "rateado nos itens da nota"
+          ]
+        ]
+      },
+      "legenda": "Faz entrega ou vende para outras empresas? 🚚\n\nA NF-e do Kore PDV tem:\n✅ Transportadora (busca pelo CNPJ)\n✅ Placa do veículo e volumes\n✅ Peso bruto e líquido\n✅ Valor do frete rateado nos itens\n\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "105-primeiros-segundos",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Atendimento",
+        "titulo": "Os primeiros <span class=\"destaque\">10 segundos</span> do atendimento.",
+        "sub": "É quando o cliente decide se gostou da loja.",
+        "itens": [
+          [
+            "Bom dia olhando nos olhos",
+            "antes de qualquer coisa"
+          ],
+          [
+            "Celular longe do balcão",
+            "cliente percebe"
+          ],
+          [
+            "Ofereça ajuda",
+            "sem pressionar"
+          ]
+        ]
+      },
+      "legenda": "O cliente decide se gostou da loja nos primeiros segundos. 👋\n\n✅ Bom dia olhando nos olhos\n✅ Celular longe do balcão\n✅ Ofereça ajuda, sem pressionar\n\nE no fim, caixa rápido para ele sair satisfeito.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "106-como-funciona-teste",
+      "story": "Teste grátis",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Teste grátis",
+        "titulo": "Como funciona o <span class=\"destaque\">teste de 7 dias</span>.",
+        "sub": "Sem compromisso e sem pagar nada para testar.",
+        "itens": [
+          [
+            "Chame no WhatsApp",
+            "conte como é a sua loja"
+          ],
+          [
+            "A gente instala",
+            "e ajuda no cadastro"
+          ],
+          [
+            "Use por 7 dias",
+            "e decida depois"
+          ]
+        ]
+      },
+      "legenda": "Quer testar o Kore PDV? É simples: 🙌\n\n1️⃣ Chame no WhatsApp e conte como é a sua loja\n2️⃣ A gente instala e ajuda no cadastro\n3️⃣ Use por 7 dias e decida depois\n\nAtendemos todo o Brasil.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "107-giro-de-estoque",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Giro de estoque",
+        "titulo": "Produto bom é produto que <span class=\"destaque\">gira</span>.",
+        "sub": "Quanto mais rápido vende, mais rápido o dinheiro volta.",
+        "grande": "30 dias <span class=\"amarelo\">ou</span> 6 meses?",
+        "grandeSub": "Compare quanto tempo cada produto leva para vender o estoque.",
+        "grandeTamanho": 104
+      },
+      "legenda": "Você sabe quanto tempo cada produto leva para vender? 🔄\n\n⚡ Gira em 30 dias: dinheiro volta rápido\n🐢 Leva 6 meses: dinheiro preso na prateleira\n\nCompre mais do que gira rápido e menos do que fica parado.\n\nNo Kore PDV o estoque e os mais vendidos mostram quem é quem.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "108-sua-hora",
+      "story": "Pense nisso",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Seu tempo vale",
+        "titulo": "Quantas horas você gasta com <span class=\"destaque\">papel</span>?",
+        "sub": "Caderno, conferência, digitação de nota...",
+        "grande": "<span class=\"amarelo\">5 horas</span> por semana",
+        "grandeSub": "é o que muitos donos gastam com tarefas que o sistema faz sozinho.",
+        "grandeTamanho": 108
+      },
+      "legenda": "Conferir caderno, digitar nota, contar estoque de cabeça... ⌛\n\nSão horas por semana que poderiam ir para:\n✅ Negociar com fornecedor\n✅ Atender melhor\n✅ Descansar (você também merece)\n\nO Kore PDV faz a parte repetitiva por você.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "109-senha-nao-empresta",
+      "story": "Segurança",
+      "arte": {
+        "tipo": "tela",
+        "tela": "usuarios",
+        "selo": "Segurança",
+        "titulo": "Senha <span class=\"destaque\">não se empresta</span>.",
+        "sub": "Cada usuário com o seu perfil: gerente ou operador.",
+        "chips": [
+          "Perfil gerente",
+          "Perfil operador",
+          "Acessos separados"
+        ]
+      },
+      "legenda": "“Usa a minha senha aí rapidinho.” 🙅\n\nQuando a senha é emprestada, ninguém sabe quem fez o quê.\n\nNo Kore PDV cada usuário tem o seu login, com perfil de gerente ou de operador. O operador só vê o que precisa para vender.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "110-internet-caiu",
+      "story": "Sem internet",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Sem internet",
+        "titulo": "A internet caiu. <span class=\"destaque\">E daí?</span>",
+        "sub": "O Kore PDV roda no computador da loja.",
+        "grande": "Caixa <span class=\"amarelo\">vendendo</span>",
+        "grandeSub": "Estoque baixando, vendas registradas. Nota pendente reenvia depois.",
+        "grandeTamanho": 120
+      },
+      "legenda": "Internet caiu no meio do movimento? 📶\n\nO Kore PDV roda no computador da loja: o caixa continua vendendo e o estoque continua baixando.\n\nSe alguma nota não for enviada, ela fica pendente para reenviar quando a internet voltar.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "111-reserva",
+      "story": "Dica do dia",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Dinheiro da loja",
+        "titulo": "A loja tem <span class=\"destaque\">reserva de emergência</span>?",
+        "sub": "Mês fraco, equipamento quebrado, conta inesperada...",
+        "grande": "3 meses <span class=\"amarelo\">de despesas</span>",
+        "grandeSub": "É uma boa meta para a reserva. Comece com pouco, mas comece.",
+        "grandeTamanho": 104
+      },
+      "legenda": "Se a geladeira quebrar amanhã, a loja tem dinheiro para consertar? 🧊🔧\n\nUma reserva de emergência evita:\n❌ Empréstimo caro\n❌ Atrasar fornecedor\n❌ Tirar do seu bolso\n\nMeta: o equivalente a 3 meses de despesas. Comece separando um pouco do lucro todo mês.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "112-quiz-margem",
+      "story": "Teste rápido",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Teste rápido",
+        "titulo": "Comprou por R$ 10 e vendeu por R$ 15. <span class=\"destaque\">Qual a margem?</span>",
+        "sub": "Responda nos comentários antes de ver a legenda.",
+        "grande": "50% <span class=\"amarelo\">ou</span> 33%?",
+        "grandeSub": "Dica: margem é calculada sobre o preço de venda.",
+        "grandeTamanho": 130
+      },
+      "legenda": "Teste rápido! 🧠\n\nComprou por R$ 10 e vendeu por R$ 15. Qual a margem?\n\n.\n.\n.\n\nResposta: 33%. O lucro de R$ 5 dividido pelo preço de venda (R$ 15).\nOs 50% são o markup, calculado sobre o custo.\n\nAcertou? No Kore PDV a margem de cada produto já aparece calculada.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "113-curva-abc",
+      "story": "Salve este post",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Curva ABC",
+        "titulo": "Nem todo produto <span class=\"destaque\">merece a mesma atenção</span>.",
+        "sub": "Separe o seu estoque em 3 grupos:",
+        "itens": [
+          [
+            "A: poucos produtos, muita venda",
+            "nunca pode faltar"
+          ],
+          [
+            "B: venda média",
+            "atenção normal"
+          ],
+          [
+            "C: muitos produtos, pouca venda",
+            "compre pouco e com cuidado"
+          ]
+        ]
+      },
+      "legenda": "Já ouviu falar em curva ABC? 🅰️🅱️©️\n\n🅰️ Poucos produtos que fazem a maior parte das vendas: nunca podem faltar\n🅱️ Venda média: atenção normal\n©️ Muitos produtos que vendem pouco: compre pouco\n\nO relatório de mais vendidos do Kore PDV é o ponto de partida.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "114-para-quem",
+      "story": "Para o seu comércio",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Para quem é",
+        "titulo": "Feito para o <span class=\"destaque\">seu tipo de comércio</span>.",
+        "sub": "Do mercadinho ao depósito.",
+        "itens": [
+          [
+            "Mercadinho e conveniência",
+            "venda rápida no leitor"
+          ],
+          [
+            "Padaria, açougue, hortifrúti",
+            "venda por peso e etiqueta"
+          ],
+          [
+            "Loja e depósito",
+            "NF-e, estoque e vários caixas"
+          ]
+        ]
+      },
+      "legenda": "O Kore PDV atende o seu comércio? Provavelmente sim. 🏪\n\n✅ Mercadinho e conveniência\n✅ Padaria, açougue e hortifrúti (venda por peso)\n✅ Loja de variedades\n✅ Depósito e distribuidora (NF-e com transportadora)\n\nAtendemos todo o Brasil.\n👉 Chame no WhatsApp e conte como é a sua loja."
+    },
+    {
+      "id": "115-fim-de-janeiro",
+      "ate": "2027-02-05",
+      "story": "Fim do mês",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Fim de janeiro",
+        "titulo": "Checklist para <span class=\"destaque\">fechar o mês</span>.",
+        "sub": "Faça antes do dia 1º de fevereiro.",
+        "itens": [
+          [
+            "Confira o lucro de janeiro",
+            "e compare com dezembro"
+          ],
+          [
+            "Mande os XML ao contador",
+            "um ZIP com o mês todo"
+          ],
+          [
+            "Veja o que ficou parado",
+            "e pense numa promoção"
+          ],
+          [
+            "Separe o pró-labore",
+            "e a reserva da loja"
+          ]
+        ]
+      },
+      "legenda": "Janeiro está acabando. Hora do checklist! ✅\n\n1️⃣ Confira o lucro do mês\n2️⃣ Mande os XML ao contador\n3️⃣ Veja o que ficou parado no estoque\n4️⃣ Separe o seu pró-labore e a reserva\n\nNo Kore PDV os três primeiros saem do sistema em poucos cliques.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "116-impressora-cupom",
+      "story": "Cupom",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Impressora",
+        "titulo": "Cupom na impressora <span class=\"destaque\">que você já tem</span>.",
+        "sub": "Impressora térmica de bobina 80 mm ou 58 mm.",
+        "grande": "80 <span class=\"amarelo\">ou</span> 58 mm",
+        "grandeSub": "Com a mensagem que você quiser no rodapé do cupom.",
+        "grandeTamanho": 130
+      },
+      "legenda": "Precisa trocar a impressora para usar sistema? Talvez não. 🖨️\n\nO Kore PDV imprime o cupom em impressora térmica de bobina 80 mm ou 58 mm.\n\nE você escolhe a mensagem do rodapé: agradecimento, horário de funcionamento, WhatsApp da loja...\n👉 Chame no WhatsApp e tire suas dúvidas."
+    },
+    {
+      "id": "117-como-foi-janeiro",
+      "ate": "2027-02-10",
+      "story": "Como foi janeiro?",
+      "arte": {
+        "tipo": "tela",
+        "tela": "financeiro",
+        "selo": "Balanço do mês",
+        "titulo": "Como foi <span class=\"destaque\">janeiro</span> na sua loja?",
+        "sub": "Faturamento, lucro, ticket médio e mais vendidos do mês.",
+        "chips": [
+          "Faturamento",
+          "Lucro",
+          "Ticket médio"
+        ]
+      },
+      "legenda": "Primeiro mês do ano chegando ao fim. Como foi? 📈\n\nNo Kore PDV você escolhe o período e vê:\n✅ Faturamento\n✅ Lucro\n✅ Ticket médio\n✅ Produtos mais vendidos\n\nE compara com dezembro para saber se a loja está crescendo.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "118-erros-cadastro",
+      "story": "Arraste no feed",
+      "carrossel": [
+        {
+          "tipo": "grande",
+          "selo": "Cadastro de produtos",
+          "titulo": "3 erros de cadastro que <span class=\"destaque\">bagunçam o estoque</span>",
+          "sub": "Salve e confira na sua loja.",
+          "grande": "3 <span class=\"amarelo\">erros</span>",
+          "grandeSub": "Arraste para o lado →"
+        },
+        {
+          "tipo": "lista",
+          "selo": "Erro 1",
+          "titulo": "Mesmo produto <span class=\"destaque\">cadastrado duas vezes</span>",
+          "sub": "Entra num cadastro e sai pelo outro.",
+          "itens": [
+            [
+              "O que acontece",
+              "um fica sobrando, o outro negativo"
+            ],
+            [
+              "Como evitar",
+              "procure pelo código antes de cadastrar"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Erro 2",
+          "titulo": "Unidade <span class=\"destaque\">errada</span>",
+          "sub": "Comprou caixa com 12, cadastrou como 1.",
+          "itens": [
+            [
+              "O que acontece",
+              "estoque e custo errados"
+            ],
+            [
+              "Como evitar",
+              "confira a unidade na entrada da nota"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "selo": "Erro 3",
+          "titulo": "Produto <span class=\"destaque\">sem código de barras</span>",
+          "sub": "O operador digita e escolhe o item errado.",
+          "itens": [
+            [
+              "O que acontece",
+              "vende um, baixa outro"
+            ],
+            [
+              "Como evitar",
+              "cadastre o código de barras de todo produto que tiver"
+            ]
+          ],
+          "cta": "TESTE GRÁTIS 7 DIAS"
+        }
+      ],
+      "legenda": "Estoque que nunca bate pode ser culpa do cadastro. 🗂️\n\n1️⃣ Mesmo produto cadastrado duas vezes\n2️⃣ Unidade errada (caixa com 12 cadastrada como 1)\n3️⃣ Produto sem código de barras\n\nArrume esses três e boa parte da diferença some.\n👉 Chame no WhatsApp e teste o Kore PDV 7 dias grátis."
+    },
+    {
+      "id": "119-carnaval",
+      "ate": "2027-02-09",
+      "story": "Carnaval",
+      "arte": {
+        "tipo": "lista",
+        "selo": "Fevereiro chegando",
+        "titulo": "Carnaval vem aí: <span class=\"destaque\">prepare o estoque</span>.",
+        "sub": "Feriado bom de venda começa com compra planejada.",
+        "itens": [
+          [
+            "Bebidas e gelo",
+            "veja quanto vendeu no último feriado"
+          ],
+          [
+            "Descartáveis e petiscos",
+            "saem junto com a bebida"
+          ],
+          [
+            "Troco reforçado",
+            "e equipe escalada nos dias de pico"
+          ]
+        ]
+      },
+      "legenda": "Fevereiro chegando, e com ele o Carnaval! 🎉\n\n✅ Bebidas e gelo: veja quanto vendeu no último feriado\n✅ Descartáveis e petiscos saem junto\n✅ Troco reforçado e equipe escalada\n\nNo Kore PDV o relatório por período mostra o que mais saiu nos feriados anteriores.\n👉 Chame no WhatsApp."
+    },
+    {
+      "id": "120-teste-fevereiro",
+      "story": "Teste grátis",
+      "arte": {
+        "tipo": "grande",
+        "selo": "Teste grátis",
+        "titulo": "Ainda no caderno? <span class=\"destaque\">Fevereiro</span> pode ser diferente.",
+        "sub": "Instale, use na sua loja e decida depois.",
+        "grande": "7 dias <span class=\"amarelo\">grátis</span>",
+        "grandeSub": "Caixa, estoque e financeiro em um só sistema."
+      },
+      "legenda": "Janeiro passou. Fevereiro pode começar diferente. 🚀\n\nTeste o Kore PDV por 7 dias grátis:\n✅ Frente de caixa rápida\n✅ Estoque que baixa sozinho\n✅ Lucro de verdade no relatório\n\n👉 Chame no WhatsApp e agende o seu teste."
     }
   ],
   "videos": [
